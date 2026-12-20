@@ -1,0 +1,90 @@
+# Relationformer on AEC-bench floor plans (whole letterboxed plans, no patches).
+# Architecture and loss weights as in methods/relationformer of PID2Graph-bench (Stuermer et al.,
+# arXiv:2411.13929, Table A1); the changes for AEC-bench are explained in doc/PIPELINE.md.
+
+DATA:
+  DIM: 2
+  ROOT: ./data/aec_graphs           # output of aec2graph-preprocess (paths are relative to the repository root)
+  BATCH_SIZE: 4                     # per GPU, can be overwritten with -b (1024x1024 inputs: 4x the pixels of PID2Graph)
+  NUM_WORKERS: 4
+  SEED: 42
+  TRAIN_SOURCES: []                 # restrict training to these sources, e.g. ['2000', '6000'] ([] = all)
+
+AUGMENT:
+  ENABLED: True
+  FLIP_PROB: 0.5
+  ROT90: True
+  MAX_ANGLE: 0.0                    # degrees; rotating large room boxes inflates their enclosing box
+  SCALE: [0.8, 1.0]                 # only zoom out, so that no node leaves the image
+  BRIGHTNESS: 0.2
+  CONTRAST: 0.2
+  BLUR_PROB: 0.2
+  BLUR_RADIUS: [0.3, 1.0]
+
+MODEL:
+  NUM_OBJ_CLS: auto                 # number of node classes of the dataset (meta.node_classes)
+  NUM_REL_CLS: auto                 # number of edge classes of the dataset (connected_to, contains)
+  DEFORM_ATTN_IMPL: auto            # auto | cuda (compiled models/ops) | pytorch
+  ENCODER:
+    HIDDEN_DIM: 512
+    POSITION_EMBEDDING: sine
+    LR_BACKBONE: 3e-5
+    NUM_FEATURE_LEVELS: 3
+    BACKBONE: resnet101
+    PRETRAINED: True                # ImageNet weights from torchvision
+    MASKS: False
+    DILATION: False
+  DECODER:
+    HIDDEN_DIM: 512
+    NHEADS: 8
+    ENC_LAYERS: 6
+    DEC_LAYERS: 6
+    DIM_FEEDFORWARD: 2048
+    DROPOUT: 0.1
+    ACTIVATION: relu
+    NUM_FEATURE_LEVELS: 4
+    DEC_N_POINTS: 4
+    ENC_N_POINTS: 4
+    NUM_QUERIES: 401                # 400 object tokens + 1 relation token (plans have at most 166 nodes)
+    TWO_STAGE: False
+    INTERMEDIATE: True
+    AUX_LOSS: True
+    WITH_BOX_REFINE: True
+    ADD_EMB_REL: True
+    DROPOUT_REL: True
+    NORM_REL_EMB: True
+
+TRAIN:
+  EPOCHS: 300                       # ~84 training plans: ~21 iterations per epoch with batch 4
+  LR: 1e-4
+  LR_BACKBONE: 3e-5
+  WEIGHT_DECAY: 1e-4
+  LR_DROP: 225                      # StepLR step (epochs), 3/4 of EPOCHS as 60/80 in the paper
+  CLIP_MAX_NORM: 0.1
+  AMP: ''                           # '' (fp32) | bf16 | fp16
+  PRETRAIN: ''                      # checkpoint to fine-tune from (model weights only)
+  SAVE_PATH: ./trained_weights/relationformer
+  VAL_INTERVAL: 5
+  LOG_INTERVAL: 10
+  # matcher
+  COST_CLASS: 3
+  COST_BBOX: 2
+  COST_GIOU: 3
+  # loss
+  EOS_COEF: 0.1                     # weight of the "no object" class
+  FG_EDGE_PER_IMG: 120              # sampled annotated edges per plan (both directions are used)
+  BG_EDGE_PER_IMG: 360              # sampled non-adjacent pairs per plan
+  W_BBOX: 2.0
+  W_CLASS: 2.0
+  W_CARD: 1.0                       # logging only, no gradient
+  W_NODE: 4.0
+  W_EDGE: 3.0
+
+EVAL:
+  NODE_THRESH: 0.0                  # nodes: argmax != "no object" and score >= NODE_THRESH
+  EDGE_THRESH: 0.5                  # edges: 1 - p(no edge) >= EDGE_THRESH
+  MAX_EDGES: 1000                   # most confident edges kept per plan (GT plans have < 200)
+  IOU_THRESH: 0.5
+
+log:
+  exp_name: aec

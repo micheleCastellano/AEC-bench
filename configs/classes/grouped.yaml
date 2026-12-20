@@ -1,0 +1,10 @@
+# Macro-classes: aec2graph-preprocess --class-map configs/classes/grouped.yaml
+# class of the model: [annotated labels] (see aec2graph/classes.py)
+room: [Bedroom, Garage, Kitchen, Outdoor, Room, Storage, Bathroom, LivingRoom, HallWay, DiningRoom, OpenToBelow]
+door: [Doors]
+window: [Window]
+openspace: [OpenSpace]
+item: [Chair, Toilet, Sink, Shower, Table, Couch, Stove, Car, Stairs, TableWithChairs, Washer, WaterHeater, Dryer,
+       Dishwasher, Refrigerator, Freezer, Oven, Microwave, Bathtub, Bidet, Bed, Nightstand, Dresser, Wardrobe, Cabinet,
+       Desk, Bookshelf, Television, Armchair, Bench, Fireplace, AirConditioner, Radiator, Boiler, ElectricalPanel,
+       Elevator, Closet, LaundryBasket, Plant, Lamp, Rug, UnknownItem]

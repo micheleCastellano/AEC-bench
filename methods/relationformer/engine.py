@@ -1,0 +1,158 @@
+"""Training/evaluation building blocks shared by ``train.py`` and ``evaluate.py``."""
+import math
+import time
+from collections import defaultdict
+from contextlib import nullcontext
+
+import torch
+
+from aec2graph import pipeline
+from aec2graph.metrics import GraphEvaluator
+
+from .inference import graph_infer
+from .losses import SetCriterion
+from .models import build_relationformer
+from .models.matcher import build_matcher
+from .util.config import _wrap, load_config
+from .util.dist import all_gather_object, is_main_process, reduce_mean
+
+
+def build_model_and_criterion(config, device):
+    model = build_relationformer(config).to(device)
+    criterion = SetCriterion(config, build_matcher(config), model.relation_embed).to(device)
+    return model, criterion
+
+
+def load_trained_model(checkpoint, device, config_path=None):
+    """Model of a training checkpoint (in eval mode) and its configuration (``config_path`` overrides it)."""
+    ckpt = torch.load(checkpoint, map_location='cpu', weights_only=False)
+    config = load_config(config_path) if config_path else _wrap(ckpt['config'])
+    config.MODEL.ENCODER.PRETRAINED = False
+    model, _ = build_model_and_criterion(config, device)
+    model.load_state_dict(ckpt['model'])
+    return model.eval(), config
+
+
+def _match(name, keywords):
+    return any(k in name for k in keywords)
+
+
+def build_optimizer(model, config):
+    lr = float(config.TRAIN.LR)
+    params = [
+        {'params': [p for n, p in model.named_parameters()
+                    if not _match(n, ['backbone', 'reference_points', 'sampling_offsets']) and p.requires_grad],
+         'lr': lr},
+        {'params': [p for n, p in model.named_parameters() if _match(n, ['backbone']) and p.requires_grad],
+         'lr': float(config.TRAIN.LR_BACKBONE)},
+        {'params': [p for n, p in model.named_parameters()
+                    if _match(n, ['reference_points', 'sampling_offsets']) and p.requires_grad],
+         'lr': lr * 0.1},
+    ]
+    optimizer = torch.optim.AdamW(params, lr=lr, weight_decay=float(config.TRAIN.WEIGHT_DECAY))
+    scheduler = torch.optim.lr_scheduler.StepLR(optimizer, int(config.TRAIN.LR_DROP))
+    return optimizer, scheduler
+
+
+def autocast_context(config, device):
+    amp = str(config.TRAIN.AMP or '').lower()
+    if device.type != 'cuda' or amp not in ('bf16', 'fp16'):
+        return nullcontext()
+    return torch.autocast('cuda', dtype=torch.bfloat16 if amp == 'bf16' else torch.float16)
+
+
+def to_device(targets, device):
+    return [{k: v.to(device, non_blocking=True) if torch.is_tensor(v) else v for k, v in t.items()} for t in targets]
+
+
+def train_one_epoch(model, criterion, loader, optimizer, scaler, config, device, epoch, writer=None, max_iters=0):
+    model.train()
+    criterion.train()
+    sums, count = defaultdict(float), 0
+    n_iters = len(loader) if not max_iters else min(max_iters, len(loader))
+    t0 = time.time()
+    for it, (images, targets) in enumerate(loader):
+        if max_iters and it >= max_iters:
+            break
+        images = [im.to(device, non_blocking=True) for im in images]
+        targets = to_device(targets, device)
+        with autocast_context(config, device):
+            h, out = model(images)
+            losses = criterion(h, out, targets)
+        loss = losses['total']
+        if not math.isfinite(loss.item()):
+            raise FloatingPointError(f'non finite loss at epoch {epoch} iteration {it}: {losses}')
+
+        optimizer.zero_grad(set_to_none=True)
+        scaler.scale(loss).backward()
+        if config.TRAIN.CLIP_MAX_NORM > 0:
+            scaler.unscale_(optimizer)
+            torch.nn.utils.clip_grad_norm_(model.parameters(), config.TRAIN.CLIP_MAX_NORM)
+        scaler.step(optimizer)
+        scaler.update()
+
+        for k in ('total', 'class', 'nodes', 'boxes', 'edges', 'cards'):
+            sums[k] += losses[k].item()
+        count += 1
+        if is_main_process() and (it % config.TRAIN.LOG_INTERVAL == 0 or it == n_iters - 1):
+            speed = (time.time() - t0) / (it + 1)
+            msg = ' '.join(f'{k} {losses[k].item():.4f}' for k in ('total', 'class', 'nodes', 'boxes', 'edges'))
+            print(f'epoch {epoch} [{it + 1}/{n_iters}] {msg} | {speed:.2f}s/it', flush=True)
+            if writer is not None:
+                step = epoch * n_iters + it
+                for k in ('total', 'class', 'nodes', 'boxes', 'edges', 'cards'):
+                    writer.add_scalar(f'train_iter/{k}', losses[k].item(), step)
+    return {k: reduce_mean(v / max(count, 1), device) for k, v in sums.items()}
+
+
+def gt_graph(target, size):
+    """Target of the dataset -> graph dict in pixel coordinates (xyxy)."""
+    return pipeline.target_to_graph({k: target[k].cpu().numpy() for k in ('boxes', 'labels', 'edges')}, size)
+
+
+@torch.no_grad()
+def predict(model, loader, config, device, criterion=None, max_iters=0):
+    """Run the model on a loader. Returns ({dataset index: (prediction, ground truth)}, mean losses)."""
+    model.eval()
+    preds = {}
+    sums, count = defaultdict(float), 0
+    for it, (images, targets) in enumerate(loader):
+        if max_iters and it >= max_iters:
+            break
+        images = [im.to(device, non_blocking=True) for im in images]
+        targets = to_device(targets, device)
+        with autocast_context(config, device):
+            h, out = model(images)
+            if criterion is not None:
+                losses = criterion(h, out, targets)
+                for k in ('total', 'class', 'nodes', 'boxes', 'edges', 'cards'):
+                    sums[k] += losses[k].item()
+                count += 1
+            results = graph_infer(h, out, model.relation_embed, node_thresh=config.EVAL.NODE_THRESH,
+                                  edge_thresh=config.EVAL.EDGE_THRESH, max_edges=config.EVAL.MAX_EDGES)
+        for img, tgt, res in zip(images, targets, results):
+            size = img.shape[-1]
+            res['boxes'] = res['boxes'] * size
+            preds[tgt['index']] = (res, gt_graph(tgt, size))
+    losses = {k: v / max(count, 1) for k, v in sums.items()}
+    return preds, losses
+
+
+def evaluate_graphs(preds, dataset, config, by_source=True):
+    """Evaluators overall (``'all'``) and per source. ``preds`` is the output of ``predict``."""
+    return pipeline.evaluate_pairs(preds, dataset, config.EVAL.IOU_THRESH, by_source=by_source)
+
+
+def gather_evaluators(evaluators, iou_thr):
+    """Merge evaluators of all ranks (only rank 0 gets the result)."""
+    states = all_gather_object({k: v.state() for k, v in evaluators.items()})
+    merged = {}
+    for st in states:
+        for k, s in st.items():
+            ev = GraphEvaluator.from_state(s, iou_thr)
+            if k in merged:
+                merged[k].merge(ev)
+            else:
+                merged[k] = ev
+    return merged
+

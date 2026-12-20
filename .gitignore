@@ -1,0 +1,27 @@
+# editors / notebooks
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# generated datasets (data/all-images and data/graphml are tracked), checkpoints and results
+/data/aec_graphs*/
+/trained_weights/
+/results/
+/output/
+runs/
+
+# compiled deformable attention ops
+methods/*/models/ops/build/
+methods/*/models/ops/dist/
+methods/*/models/ops/*.egg-info/
+
+# SLURM logs
+/logs/*
+!/logs/.gitkeep

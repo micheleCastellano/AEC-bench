@@ -1,0 +1,5 @@
+# PyTorch/torchvision must match the CUDA version of the machine and are installed separately, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130   (CUDA 13, Blackwell GPUs)
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126   (CUDA 12.6)
+# numpy, scipy, pillow and pyyaml come with the shared package (pip install -e .)
+tensorboard>=2.14,<3
