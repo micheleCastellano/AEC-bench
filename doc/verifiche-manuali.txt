@@ -1,0 +1,4 @@
+- le stanze devono essere classificate correttamente 
+- se due stanze adiacenti non sono separate ne da muri ne da porte, devono essere separate da un oggetto OpenSpace
+- le metrature esplicite siano riportate in metadata
+- ogni oggetto all'interno di una stanza abbia riquadro e label corretti

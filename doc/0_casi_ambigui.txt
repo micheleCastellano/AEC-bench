@@ -1,0 +1,31 @@
+casi ambigui
+- 4000-0009 come divido living room e dining room e dove posiziono il nodo openspace
+- 4000-0010 come divido living room e dining room e dove posiziono il nodo openspace
+- 4000-0011 il tavolo fuori da qualsiasi stanza
+- 4000-0013 il tavolo fuori da qualsiasi stanza
+- 4000-0015 ci sono due misure per il hallway
+- 4000-0016 ???
+
+
+
+ha senso che tutti i bounding box siano adiacenti?
+ha senso il nodo openspace?
+
+
+
+tutto ciò che sta fuori dentro una stanza viene ignorato
+dove ci sono i dubbi fare 50% 
+
+
+
+
+esempi annotati
+0000-0001.png
+2000-0003.png
+2000-0010.jpg
+4000-0001.png
+4000-0009.png
+4000-0010.png
+4000-0013.png
+4000-0016.png
+4000-0017.png

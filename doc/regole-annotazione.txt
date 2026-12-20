@@ -1,0 +1,73 @@
+REGOLE DI ANNOTAZIONE DELLE PLANIMETRIE PER LABEL STUDIO
+
+1. Riferimenti
+   - Usa label-studio-config.xml come riferimento vincolante per controlli,
+     etichette e tipi di relazione. Rispetta maiuscole e minuscole (HallWay).
+   - Usa le annotazioni manuali di ambiguous-examples.json come riferimento
+     principale per interpretare simboli, disegnare riquadri e stabilire
+     collegamenti. Non copiare etichette storiche assenti dalla configurazione.
+   - Esamina l'intera planimetria e ingrandisci i dettagli dubbi prima di
+     annotarli. Non confondere gli oggetti con muri, quote o segni grafici.
+   - checkpoint-45-annotations.json contiene le annotazioni delle prime 45 
+     immagini, ma è un file molto grosso, quindi NON leggerlo.
+
+2. Ambienti e superfici
+   - Usa il controllo room e un riquadro per ogni ambiente riconoscibile.
+     Scegli i confini in base a muri, aperture e separazioni funzionali
+     leggibili; non unire ambienti solo perché manca una parete.
+   - In uno spazio aperto, separa le zone chiaramente distinguibili per uso:
+     LivingRoom dove ci sono divano e TV, DiningRoom dove c'è il tavolo da
+     pranzo con le sedie, HallWay dove c'è l'ingresso o il disimpegno.
+     Collega ogni coppia di zone direttamente comunicanti tramite un nodo
+     OpenSpace nel passaggio comune. Non collegare zone non adiacenti.
+   - Trascrivi ogni superficie stampata e leggibile in meta.text come array
+     di stringhe (es. ["11.6"]), nel nodo dell'ambiente che contiene la
+     scritta. Mantieni il valore riportato anche se comprende più ambienti:
+     non stimarlo, non ripartirlo e non duplicarlo negli altri nodi.
+     Ometti meta.text se la superficie è assente o illeggibile.
+
+3. Oggetti e aperture
+   - Usa il controllo item e un riquadro aderente per ogni oggetto distinguibile.
+     Se il disegno e le annotazioni manuali mostrano un insieme riconoscibile,
+     usa la relativa etichetta composta (es. TableWithChairs): non annotare
+     di nuovo il tavolo e le sedie dello stesso insieme.
+   - Usa Doors per le porte riconoscibili, comprese quelle scorrevoli quando
+     il simbolo è sufficientemente chiaro; usa Window per le finestre.
+     Usa OpenSpace per un passaggio senza porta, non per l'intera zona aperta.
+   - Usa UnknownItem se il simbolo si distingue come oggetto ma non puoi
+     assegnargli con sicurezza un'etichetta più specifica. Non duplicare
+     sotto UnknownItem un oggetto già identificato. Se non è chiaro nemmeno
+     che il segno rappresenti un oggetto (tratto isolato, retino o contorno
+     troppo incompleto), non etichettarlo e segnalalo nel riepilogo.
+
+4. Relazioni
+   - Usa connected_to fra ciascun ambiente e il riquadro Doors o OpenSpace
+     che gli dà accesso. Per un passaggio tra due ambienti, crea due relazioni
+     verso lo stesso nodo, una per ambiente. Se una porta conduce all'esterno
+     e quel lato non ha un ambiente annotato, collega solo il lato noto.
+   - Usa contains dall'ambiente al rispettivo oggetto, anche per UnknownItem.
+     Se un oggetto è esterno a tutti gli ambienti annotati, lascialo senza
+     relazione invece di assegnarlo all'ambiente più vicino.
+   - Nel JSON, usa from_id per l'ambiente e to_id per l'oggetto o il nodo di
+     passaggio, type "relation", direction "right" e labels con un solo
+     valore ("connected_to" o "contains"). Non duplicare i collegamenti.
+
+5. Esportazione e verifica
+   - Salva un file <nome-planimetria>-label-studio.json nella cartella
+     annotations, con un array di un solo task e una sola annotazione.
+     In annotations[0].result inserisci i riquadri e le relazioni.
+   - Riprendi il formato data.image dall'export manuale, sostituendo il nome
+     dell'immagine, ad es. "/data/local-files/?d=all-images%5C2000-0001.png".
+   - Usa larghezza e altezza effettive del PNG in original_width e
+     original_height (3079 × 2733 px per 2000-0001). Converti x e larghezza
+     in percentuale sulla larghezza; y e altezza sull'altezza. x e y sono
+     l'angolo superiore sinistro. Per riquadri non ruotati, conserva image_rotation
+     e value.rotation a 0 e usa "image" come to_name.
+   - Verifica che il JSON sia valido, che i controlli e le etichette siano
+     ammessi, che larghezza e altezza siano positive e che i riquadri
+     rientrino nell'immagine. Verifica gli ID univoci e che ogni relazione
+     punti a due riquadri esistenti, con il tipo di collegamento corretto.
+   - Non modificare l'export manuale o le annotazioni di altre planimetrie
+     e non importare direttamente in Label Studio. Nel riepilogo indica
+     il percorso del risultato, il numero di ambienti, oggetti e relazioni
+     e i dubbi rimasti; indica anche quanti oggetti sono UnknownItem, se presenti.

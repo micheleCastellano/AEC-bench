@@ -1,0 +1,72 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" />
+  <RectangleLabels name="room" toName="image">
+    <Label value="Bedroom" background="#FFC069" /> <!-- Camera da letto -->
+    <Label value="Garage" background="#5CDBD3" /> <!-- Garage -->
+    <Label value="Kitchen" background="#D3F261" /> <!-- Cucina -->
+    <Label value="Outdoor" background="#9254DE" /> <!-- Esterno -->
+    <Label value="Room" background="#ADC6FF" /> <!-- Stanza -->
+    <Label value="Storage" background="#601010" /> <!-- Ripostiglio -->
+    <Label value="Bathroom" background="#FF85C0" /> <!-- Bagno -->
+    <Label value="LivingRoom" background="#36CFC9" /> <!-- Soggiorno -->
+    <Label value="HallWay" background="#AD8B00" /> <!-- Corridoio -->
+    <Label value="DiningRoom" background="#FF7A45" /> <!-- Sala da pranzo -->
+    <Label value="OpenToBelow" background="#87E8DE" /> <!-- Vuoto sul piano inferiore -->
+  </RectangleLabels>
+  
+
+
+
+  <RectangleLabels name="item" toName="image">
+    <Label value="Doors" background="#2F54EB" /> <!-- Porte -->
+    <Label value="OpenSpace" background="#13C2C2"/> <!-- Open space -->
+    <Label value="Chair" background="#FA8C16" /> <!-- Sedia -->
+    <Label value="Toilet" background="#389E0D" /> <!-- WC -->
+    <Label value="Sink" background="#597EF7" /> <!-- Lavandino -->
+    <Label value="Shower" background="#722ED1" /> <!-- Doccia -->
+    <Label value="Table" background="#EB2F96" /> <!-- Tavolo -->
+    <Label value="Couch" background="#52C41A" /> <!-- Divano -->
+    <Label value="Stove" background="#F759AB" /> <!-- Piano cottura -->
+    <Label value="Car" background="#1890FF" /> <!-- Automobile -->
+    <Label value="Stairs" background="#FA541C" /> <!-- Scale -->
+    <Label value="TableWithChairs" background="#D4380D"/> <!-- Tavolo con sedie -->
+    <Label value="Window" background="#08979C"/> <!-- Finestra -->
+    <Label value="Washer" background="#7CB305" /> <!-- Lavatrice -->
+    <Label value="WaterHeater" background="#531DAB" /> <!-- Scaldabagno -->
+    <Label value="Dryer" background="#237804" /> <!-- Asciugatrice -->
+    <Label value="Dishwasher" background="#096DD9" /> <!-- Lavastoviglie -->
+    <Label value="Refrigerator" background="#0050B3" /> <!-- Frigorifero -->
+    <Label value="Freezer" background="#10239E" /> <!-- Congelatore -->
+    <Label value="Oven" background="#D46B08" /> <!-- Forno -->
+    <Label value="Microwave" background="#874D00" /> <!-- Microonde -->
+    <Label value="Bathtub" background="#36A6D1" /> <!-- Vasca da bagno -->
+    <Label value="Bidet" background="#D43878" /> <!-- Bidet -->
+    <Label value="Bed" background="#A0D911" /> <!-- Letto -->
+    <Label value="Nightstand" background="#FADB14" /> <!-- Comodino -->
+    <Label value="Dresser" background="#FAAD14" /> <!-- Cassettiera -->
+    <Label value="Wardrobe" background="#7A52AA" /> <!-- Armadio -->
+    <Label value="Cabinet" background="#13A8A8" /> <!-- Mobile -->
+    <Label value="Desk" background="#389EAC" /> <!-- Scrivania -->
+    <Label value="Bookshelf" background="#876800" /> <!-- Libreria -->
+    <Label value="Television" background="#262626" /> <!-- Televisione -->
+    <Label value="Armchair" background="#D32029" /> <!-- Poltrona -->
+    <Label value="Bench" background="#AD4E00" /> <!-- Panca -->
+    <Label value="Fireplace" background="#820014" /> <!-- Camino -->
+    <Label value="AirConditioner" background="#1D39C4" /> <!-- Condizionatore -->
+    <Label value="Radiator" background="#A8071A" /> <!-- Radiatore -->
+    <Label value="Boiler" background="#614700" /> <!-- Caldaia -->
+    <Label value="ElectricalPanel" background="#254000" /> <!-- Quadro elettrico -->
+    <Label value="Elevator" background="#003A8C" /> <!-- Ascensore -->
+    <Label value="Closet" background="#780650" /> <!-- Ripostiglio -->
+    <Label value="LaundryBasket" background="#5B8C00" /> <!-- Cesto per la biancheria -->
+    <Label value="Plant" background="#3F6600" /> <!-- Pianta -->
+    <label value="Lamp" background="#D4B106" /> <!-- Lampada -->
+    <Label value="Rug" background="#9254A0" /> <!-- Tappeto -->
+    <Label value="UnknownItem" background="#7A52AA" /> <!-- Oggetto non identificato / sconosciuto -->
+
+  </RectangleLabels>
+  <Relations>
+    <Relation value="connected_to" />
+    <Relation value="contains" />
+  </Relations>
+</View>
