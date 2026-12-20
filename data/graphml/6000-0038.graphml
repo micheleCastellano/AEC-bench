@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="r38-001">
+      <data key="label">LivingRoom</data>
+      <data key="xmin">120.41599999999998</data>
+      <data key="ymin">94.1263736279</data>
+      <data key="xmax">742.8480000000001</data>
+      <data key="ymax">389.2252747441</data>
+    </node>
+    <node id="i38-002">
+      <data key="label">Armchair</data>
+      <data key="xmin">135.68</data>
+      <data key="ymin">118.7179487132</data>
+      <data key="xmax">206.91199999999998</data>
+      <data key="ymax">193.3406593488</data>
+    </node>
+    <node id="i38-003">
+      <data key="label">Armchair</data>
+      <data key="xmin">136.52800000000002</data>
+      <data key="ymin">281.5311355503</data>
+      <data key="xmax">206.912</data>
+      <data key="ymax">356.15384618589997</data>
+    </node>
+    <node id="i38-004">
+      <data key="label">Table</data>
+      <data key="xmin">145.008</data>
+      <data key="ymin">211.14835162799997</data>
+      <data key="xmax">198.43200000000002</data>
+      <data key="ymax">263.7234432248</data>
+    </node>
+    <node id="i38-005">
+      <data key="label">Bookshelf</data>
+      <data key="xmin">208.60800000000003</data>
+      <data key="ymin">369.7216117055</data>
+      <data key="xmax">284.92800000000005</data>
+      <data key="ymax">392.617216124</data>
+    </node>
+    <node id="i38-006">
+      <data key="label">Couch</data>
+      <data key="xmin">544.416</data>
+      <data key="ymin">89.88644686829998</data>
+      <data key="xmax">743.696</data>
+      <data key="ymax">291.70695968999996</data>
+    </node>
+    <node id="i38-007">
+      <data key="label">Rug</data>
+      <data key="xmin">525.76</data>
+      <data key="ymin">139.9175824186</data>
+      <data key="xmax">700.4479999999999</data>
+      <data key="ymax">322.23443224799996</data>
+    </node>
+    <node id="i38-008">
+      <data key="label">Table</data>
+      <data key="xmin">583.424</data>
+      <data key="ymin">188.2527472558</data>
+      <data key="xmax">643.632</data>
+      <data key="ymax">248.45970694579998</data>
+    </node>
+    <node id="i38-009">
+      <data key="label">Television</data>
+      <data key="xmin">497.77600000000007</data>
+      <data key="ymin">361.24175823260003</data>
+      <data key="xmax">666.5279999999999</data>
+      <data key="ymax">380.74542122490004</data>
+    </node>
+    <node id="i38-010">
+      <data key="label">Window</data>
+      <data key="xmin">249.31199999999998</data>
+      <data key="ymin">79.7106227286</data>
+      <data key="xmax">461.31199999999995</data>
+      <data key="ymax">95.822344341</data>
+    </node>
+    <node id="i38-011">
+      <data key="label">Doors</data>
+      <data key="xmin">332.41600000000005</data>
+      <data key="ymin">327.322344341</data>
+      <data key="xmax">402.8</data>
+      <data key="ymax">403.6410256434</data>
+    </node>
+    <edge source="r38-001" target="i38-002">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-003">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-004">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-005">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-006">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-007">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-008">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-009">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-010">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r38-001" target="i38-011">
+      <data key="edge_label">connected_to</data>
+    </edge>
+  </graph>
+</graphml>

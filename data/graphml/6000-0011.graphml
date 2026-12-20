@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="11r001">
+      <data key="label">Bedroom</data>
+      <data key="xmin">76.0</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">327.99999999999994</data>
+      <data key="ymax">367.0</data>
+    </node>
+    <node id="11r002">
+      <data key="label">Bathroom</data>
+      <data key="xmin">328.0</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">496.99999999999994</data>
+      <data key="ymax">171.00000000000003</data>
+    </node>
+    <node id="11r003">
+      <data key="label">Kitchen</data>
+      <data key="xmin">503.0</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">633.0</data>
+      <data key="ymax">211.0</data>
+    </node>
+    <node id="11r004">
+      <data key="label">HallWay</data>
+      <data key="xmin">541.9999999999999</data>
+      <data key="ymin">211.0</data>
+      <data key="xmax">646.9999999999999</data>
+      <data key="ymax">286.0</data>
+    </node>
+    <node id="11r005">
+      <data key="label">LivingRoom</data>
+      <data key="xmin">329.0</data>
+      <data key="ymin">179.0</data>
+      <data key="xmax">542.0000000000001</data>
+      <data key="ymax">367.0</data>
+    </node>
+    <node id="11r006">
+      <data key="label">DiningRoom</data>
+      <data key="xmin">541.9999999999999</data>
+      <data key="ymin">286.0</data>
+      <data key="xmax">631.9999999999999</data>
+      <data key="ymax">367.0</data>
+    </node>
+    <node id="11i007">
+      <data key="label">Bed</data>
+      <data key="xmin">126.0</data>
+      <data key="ymin">68.0</data>
+      <data key="xmax">237.99999999999997</data>
+      <data key="ymax">208.0</data>
+    </node>
+    <node id="11i008">
+      <data key="label">Nightstand</data>
+      <data key="xmin">80.0</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">121.0</data>
+      <data key="ymax">103.0</data>
+    </node>
+    <node id="11i009">
+      <data key="label">Nightstand</data>
+      <data key="xmin">243.99999999999997</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">284.0</data>
+      <data key="ymax">103.0</data>
+    </node>
+    <node id="11i010">
+      <data key="label">Closet</data>
+      <data key="xmin">182.0</data>
+      <data key="ymin">328.0</data>
+      <data key="xmax">313.0</data>
+      <data key="ymax">368.0</data>
+    </node>
+    <node id="11i011">
+      <data key="label">Window</data>
+      <data key="xmin">60.99999999999999</data>
+      <data key="ymin">107.0</data>
+      <data key="xmax">76.99999999999999</data>
+      <data key="ymax">186.0</data>
+    </node>
+    <node id="11i012">
+      <data key="label">Sink</data>
+      <data key="xmin">345.0</data>
+      <data key="ymin">91.0</data>
+      <data key="xmax">379.0</data>
+      <data key="ymax">117.00000000000001</data>
+    </node>
+    <node id="11i013">
+      <data key="label">Toilet</data>
+      <data key="xmin">398.0</data>
+      <data key="ymin">91.0</data>
+      <data key="xmax">425.0</data>
+      <data key="ymax">129.0</data>
+    </node>
+    <node id="11i014">
+      <data key="label">Sink</data>
+      <data key="xmin">505.99999999999994</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">538.9999999999999</data>
+      <data key="ymax">103.0</data>
+    </node>
+    <node id="11i015">
+      <data key="label">Stove</data>
+      <data key="xmin">572.0</data>
+      <data key="ymin">69.0</data>
+      <data key="xmax">628.0</data>
+      <data key="ymax">114.0</data>
+    </node>
+    <node id="11i016">
+      <data key="label">UnknownItem</data>
+      <data key="xmin">588.0</data>
+      <data key="ymin">166.0</data>
+      <data key="xmax">633.0</data>
+      <data key="ymax">203.0</data>
+    </node>
+    <node id="11i017">
+      <data key="label">Window</data>
+      <data key="xmin">632.0000000000001</data>
+      <data key="ymin">103.0</data>
+      <data key="xmax">648.0000000000001</data>
+      <data key="ymax">162.0</data>
+    </node>
+    <node id="11i018">
+      <data key="label">Cabinet</data>
+      <data key="xmin">342.0</data>
+      <data key="ymin">178.0</data>
+      <data key="xmax">493.0</data>
+      <data key="ymax">220.0</data>
+    </node>
+    <node id="11i019">
+      <data key="label">Couch</data>
+      <data key="xmin">346.0</data>
+      <data key="ymin">310.00000000000006</data>
+      <data key="xmax">491.0</data>
+      <data key="ymax">368.00000000000006</data>
+    </node>
+    <node id="11i020">
+      <data key="label">TableWithChairs</data>
+      <data key="xmin">528.0</data>
+      <data key="ymin">286.0</data>
+      <data key="xmax">632.0000000000001</data>
+      <data key="ymax">368.0</data>
+    </node>
+    <node id="11i021">
+      <data key="label">Window</data>
+      <data key="xmin">632.0000000000001</data>
+      <data key="ymin">260.0</data>
+      <data key="xmax">648.0000000000001</data>
+      <data key="ymax">331.0</data>
+    </node>
+    <node id="11i022">
+      <data key="label">Doors</data>
+      <data key="xmin">326.0</data>
+      <data key="ymin">120.0</data>
+      <data key="xmax">377.0</data>
+      <data key="ymax">178.0</data>
+    </node>
+    <node id="11i023">
+      <data key="label">Doors</data>
+      <data key="xmin">588.0</data>
+      <data key="ymin">209.0</data>
+      <data key="xmax">649.0</data>
+      <data key="ymax">262.0</data>
+    </node>
+    <node id="11i024">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">314.99999999999994</data>
+      <data key="ymin">231.0</data>
+      <data key="xmax">341.0</data>
+      <data key="ymax">289.0</data>
+    </node>
+    <node id="11i025">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">520.0</data>
+      <data key="ymin">230.0</data>
+      <data key="xmax">559.9999999999999</data>
+      <data key="ymax">271.00000000000006</data>
+    </node>
+    <node id="11i026">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">561.0</data>
+      <data key="ymin">199.0</data>
+      <data key="xmax">586.9999999999999</data>
+      <data key="ymax">222.0</data>
+    </node>
+    <node id="11i027">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">588.0</data>
+      <data key="ymin">276.0</data>
+      <data key="xmax">629.9999999999999</data>
+      <data key="ymax">295.0</data>
+    </node>
+    <node id="11i028">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">530.0</data>
+      <data key="ymin">291.99999999999994</data>
+      <data key="xmax">557.0</data>
+      <data key="ymax">313.99999999999994</data>
+    </node>
+    <node id="11i029">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">513.0</data>
+      <data key="ymin">180.0</data>
+      <data key="xmax">541.9999999999999</data>
+      <data key="ymax">200.0</data>
+    </node>
+    <edge source="11r001" target="11i007">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r001" target="11i008">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r001" target="11i009">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r001" target="11i010">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r001" target="11i011">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r002" target="11i012">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r002" target="11i013">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r003" target="11i014">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r003" target="11i015">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r003" target="11i016">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r003" target="11i017">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r005" target="11i018">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r005" target="11i019">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r006" target="11i020">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r006" target="11i021">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="11r001" target="11i022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r002" target="11i022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r004" target="11i023">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r001" target="11i024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r005" target="11i024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r004" target="11i025">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r005" target="11i025">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r004" target="11i026">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r003" target="11i026">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r004" target="11i027">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r006" target="11i027">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r005" target="11i028">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r006" target="11i028">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r005" target="11i029">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="11r003" target="11i029">
+      <data key="edge_label">connected_to</data>
+    </edge>
+  </graph>
+</graphml>

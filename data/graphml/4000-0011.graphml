@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="r-g">
+      <data key="label">Garage</data>
+      <data key="xmin">642.183062322</data>
+      <data key="ymin">393.1585955264</data>
+      <data key="xmax">1416.4037636556</data>
+      <data key="ymax">759.3062953605</data>
+      <data key="meta.text">["20,79"]</data>
+    </node>
+    <node id="r-c">
+      <data key="label">Storage</data>
+      <data key="xmin">1425.4063300236</data>
+      <data key="ymin">393.1585955264</data>
+      <data key="xmax">1623.4627883656</data>
+      <data key="ymax">762.3075058827999</data>
+      <data key="meta.text">["5,36"]</data>
+    </node>
+    <node id="r-b3">
+      <data key="label">Bedroom</data>
+      <data key="xmin">1650.4704874696001</data>
+      <data key="ymin">411.16585965179996</data>
+      <data key="xmax">2085.5945250816</data>
+      <data key="ymax">780.3147700082</data>
+      <data key="meta.text">["11,65"]</data>
+    </node>
+    <node id="r-b">
+      <data key="label">Bathroom</data>
+      <data key="xmin">2094.5970914495992</data>
+      <data key="ymin">411.1658596518006</data>
+      <data key="xmax">2461.1654796909006</data>
+      <data key="ymax">780.3147700082012</data>
+      <data key="meta.text">["7,79"]</data>
+    </node>
+    <node id="r-b2">
+      <data key="label">Bedroom</data>
+      <data key="xmin">2313.4076438043326</data>
+      <data key="ymin">411.1658596518029</data>
+      <data key="xmax">2904.8280582552197</data>
+      <data key="ymax">780.3147700082054</data>
+      <data key="meta.text">["12,88"]</data>
+    </node>
+    <node id="r-b1">
+      <data key="label">Bedroom</data>
+      <data key="xmin">1980.564585174</data>
+      <data key="ymin">1005.4055690967001</data>
+      <data key="xmax">2310.6586825276</data>
+      <data key="ymax">1524.6150122614</data>
+      <data key="meta.text">["12,32"]</data>
+    </node>
+    <node id="r-l">
+      <data key="label">LivingRoom</data>
+      <data key="xmin">2319.6612488956</data>
+      <data key="ymin">789.318401823</data>
+      <data key="xmax">2904.8280582552</data>
+      <data key="ymax">1524.6150120135</data>
+      <data key="meta.text">["31,25"]</data>
+    </node>
+    <node id="r-k">
+      <data key="label">Kitchen</data>
+      <data key="xmin">1101.313943582</data>
+      <data key="ymin">792.3196125932</data>
+      <data key="xmax">1719.4901626068001</data>
+      <data key="ymax">1116.4503631318998</data>
+      <data key="meta.text">["14,70"]</data>
+    </node>
+    <node id="r-h">
+      <data key="label">HallWay</data>
+      <data key="xmin">1725.4918735187848</data>
+      <data key="ymin">786.3171913006959</data>
+      <data key="xmax">2313.6595383343847</data>
+      <data key="ymax">1115.8227472909518</data>
+      <data key="meta.text">["12,67"]</data>
+    </node>
+    <node id="i010">
+      <data key="label">Doors</data>
+      <data key="xmin">606.1727972008</data>
+      <data key="ymin">435.1755448218</data>
+      <data key="xmax">651.18562869</data>
+      <data key="ymax">729.294188898</data>
+    </node>
+    <node id="i011">
+      <data key="label">Window</data>
+      <data key="xmin">1011.2882806036</data>
+      <data key="ymin">360.1452785416001</data>
+      <data key="xmax">1092.311377214</data>
+      <data key="ymax">399.16101706679996</data>
+    </node>
+    <node id="i012">
+      <data key="label">Window</data>
+      <data key="xmin">810.2309668056</data>
+      <data key="ymin">756.3050848382</data>
+      <data key="xmax">894.254918872</data>
+      <data key="ymax">795.3208233634001</data>
+    </node>
+    <node id="i013">
+      <data key="label">Window</data>
+      <data key="xmin">1461.4165954956002</data>
+      <data key="ymin">360.1452785416001</data>
+      <data key="xmax">1542.4396921060002</data>
+      <data key="ymax">399.16101706679996</data>
+    </node>
+    <node id="i014">
+      <data key="label">Doors</data>
+      <data key="xmin">1329.378956484</data>
+      <data key="ymin">660.2663439103001</data>
+      <data key="xmax">1425.4063303743999</data>
+      <data key="ymax">765.3087169009</data>
+    </node>
+    <node id="i015">
+      <data key="label">Doors</data>
+      <data key="xmin">1434.4088963916</data>
+      <data key="ymin">672.2711864953</data>
+      <data key="xmax">1539.43883665</data>
+      <data key="ymax">792.3196125932</data>
+    </node>
+    <node id="i016">
+      <data key="label">Doors</data>
+      <data key="xmin">1629.4644996284</data>
+      <data key="ymin">777.313559238</data>
+      <data key="xmax">1731.4935844308002</data>
+      <data key="ymax">891.3595640434</data>
+    </node>
+    <node id="i017">
+      <data key="label">Doors</data>
+      <data key="xmin">1800.5132592172</data>
+      <data key="ymin">1014.4092009115</data>
+      <data key="xmax">1917.5466209488002</data>
+      <data key="ymax">1161.4685229496</data>
+    </node>
+    <node id="i018">
+      <data key="label">Doors</data>
+      <data key="xmin">1686.4807529416</data>
+      <data key="ymin">363.1464890639</data>
+      <data key="xmax">1845.5260907064</data>
+      <data key="ymax">483.19491516179994</data>
+    </node>
+    <node id="i019">
+      <data key="label">Doors</data>
+      <data key="xmin">1986.566296086</data>
+      <data key="ymin">687.2772396026</data>
+      <data key="xmax">2094.5970918004</data>
+      <data key="ymax">792.3196125932</data>
+    </node>
+    <node id="i020">
+      <data key="label">Doors</data>
+      <data key="xmin">2199.627031708</data>
+      <data key="ymin">582.2348668599001</data>
+      <data key="xmax">2313.6595379836003</data>
+      <data key="ymax">684.2760290803001</data>
+    </node>
+    <node id="i021">
+      <data key="label">Doors</data>
+      <data key="xmin">2307.6578270716</data>
+      <data key="ymin">675.2723970176</data>
+      <data key="xmax">2412.6877673299996</data>
+      <data key="ymax">792.3196125932</data>
+    </node>
+    <node id="i022">
+      <data key="label">Doors</data>
+      <data key="xmin">2304.6569716155996</data>
+      <data key="ymin">789.318401823</data>
+      <data key="xmax">2412.6877673299996</data>
+      <data key="ymax">903.3644066284</data>
+    </node>
+    <node id="i023">
+      <data key="label">Doors</data>
+      <data key="xmin">2304.6569716155996</data>
+      <data key="ymin">897.3619855838</data>
+      <data key="xmax">2409.6869118739996</data>
+      <data key="ymax">1002.4043585743999</data>
+    </node>
+    <node id="i024">
+      <data key="label">Doors</data>
+      <data key="xmin">1971.5620188060002</data>
+      <data key="ymin">990.3995157415001</data>
+      <data key="xmax">2088.5953805376002</data>
+      <data key="ymax">1101.4443100245999</data>
+    </node>
+    <node id="i025">
+      <data key="label">Doors</data>
+      <data key="xmin">2832.8075276620007</data>
+      <data key="ymin">543.2191283347</data>
+      <data key="xmax">2952.8417448496</data>
+      <data key="ymax">693.279661143</data>
+    </node>
+    <node id="i026">
+      <data key="label">Doors</data>
+      <data key="xmin">2832.8075276620007</data>
+      <data key="ymin">936.3777238611</data>
+      <data key="xmax">2952.8417448496</data>
+      <data key="ymax">1089.4394671917</data>
+    </node>
+    <node id="i027">
+      <data key="label">Doors</data>
+      <data key="xmin">2658.7579126172</data>
+      <data key="ymin">1449.5847457333</data>
+      <data key="xmax">2808.8006843648</data>
+      <data key="ymax">1569.6331718312001</data>
+    </node>
+    <node id="i028">
+      <data key="label">Doors</data>
+      <data key="xmin">2070.5902481524</data>
+      <data key="ymin">1449.5847457333</data>
+      <data key="xmax">2220.6330199</data>
+      <data key="ymax">1569.6331718312001</data>
+    </node>
+    <node id="i029">
+      <data key="label">Doors</data>
+      <data key="xmin">1314.374679204</data>
+      <data key="ymin">1041.4200968517</data>
+      <data key="xmax">1470.4191615128</data>
+      <data key="ymax">1164.4697337198002</data>
+    </node>
+    <node id="i030">
+      <data key="label">Window</data>
+      <data key="xmin">1050.2994011808</data>
+      <data key="ymin">876.3535109361001</data>
+      <data key="xmax">1107.315654494</data>
+      <data key="ymax">1029.4152542667</data>
+    </node>
+    <node id="i031">
+      <data key="label">Window</data>
+      <data key="xmin">2280.6501283184</data>
+      <data key="ymin">360.1452785416001</data>
+      <data key="xmax">2364.6740803848</data>
+      <data key="ymax">414.16707042199994</data>
+    </node>
+    <node id="i032">
+      <data key="label">Car</data>
+      <data key="xmin">744.2121471244</data>
+      <data key="ymin">492.1985472245</data>
+      <data key="xmax">1251.3567149788003</data>
+      <data key="ymax">726.2929781278</data>
+    </node>
+    <node id="i033">
+      <data key="label">Closet</data>
+      <data key="xmin">1716.4893071508</data>
+      <data key="ymin">882.3559322286</data>
+      <data key="xmax">1812.5166810412002</data>
+      <data key="ymax">1122.4527844244</data>
+    </node>
+    <node id="i034">
+      <data key="label">Bathtub</data>
+      <data key="xmin">2094.5970914496</data>
+      <data key="ymin">408.1646488816</data>
+      <data key="xmax">2181.6218989720005</data>
+      <data key="ymax">615.2481840926</data>
+    </node>
+    <node id="i035">
+      <data key="label">Shower</data>
+      <data key="xmin">2088.5953805376002</data>
+      <data key="ymin">666.2687652028</data>
+      <data key="xmax">2208.6295977252</data>
+      <data key="ymax">789.3184020709</data>
+    </node>
+    <node id="i036">
+      <data key="label">Toilet</data>
+      <data key="xmin">2256.6432850212</data>
+      <data key="ymin">408.1646488816</data>
+      <data key="xmax">2322.6621043516</data>
+      <data key="ymax">492.1985472245</data>
+    </node>
+    <node id="i037">
+      <data key="label">Sink</data>
+      <data key="xmin">2361.6732249287998</data>
+      <data key="ymin">408.1646488816</data>
+      <data key="xmax">2454.6997433632</data>
+      <data key="ymax">486.196125932</data>
+    </node>
+    <node id="i038">
+      <data key="label">Fireplace</data>
+      <data key="xmin">2307.6578270716</data>
+      <data key="ymin">1467.5920096108</data>
+      <data key="xmax">2376.6775018579997</data>
+      <data key="ymax">1533.6186440762</data>
+    </node>
+    <edge source="r-g" target="i010">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-g" target="i011">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-g" target="i012">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-c" target="i013">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-g" target="i014">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-c" target="i014">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-c" target="i015">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-k" target="i015">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i016">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-k" target="i016">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i017">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b3" target="i018">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b3" target="i019">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i019">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b" target="i020">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i020">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b2" target="i021">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i021">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-l" target="i022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-l" target="i023">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i023">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b1" target="i024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-h" target="i024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b2" target="i025">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-l" target="i026">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-l" target="i027">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-b1" target="i028">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-k" target="i029">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="r-k" target="i030">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-b" target="i031">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-g" target="i032">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-h" target="i033">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-b" target="i034">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-b" target="i035">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-b" target="i036">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-b" target="i037">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r-l" target="i038">
+      <data key="edge_label">contains</data>
+    </edge>
+  </graph>
+</graphml>

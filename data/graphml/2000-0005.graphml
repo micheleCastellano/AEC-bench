@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="room-d">
+      <data key="label">DiningRoom</data>
+      <data key="xmin">334.99999995839994</data>
+      <data key="ymin">84.54193192682197</data>
+      <data key="xmax">596.9999999375997</data>
+      <data key="ymax">401.99999991900086</data>
+    </node>
+    <node id="room-k">
+      <data key="label">Kitchen</data>
+      <data key="xmin">598.9999999536</data>
+      <data key="ymin">84.999999958</data>
+      <data key="xmax">826.9999999631999</data>
+      <data key="ymax">418.999999951</data>
+    </node>
+    <node id="room-l">
+      <data key="label">LivingRoom</data>
+      <data key="xmin">502.9999999919999</data>
+      <data key="ymin">418.999999951</data>
+      <data key="xmax">825.9999999552</data>
+      <data key="ymax">739.9999999730001</data>
+    </node>
+    <node id="room-b">
+      <data key="label">Bathroom</data>
+      <data key="xmin">183.99999996</data>
+      <data key="ymin">84.999999958</data>
+      <data key="xmax">328.00000000320006</data>
+      <data key="ymax">349.999999934</data>
+    </node>
+    <node id="room-s">
+      <data key="label">Storage</data>
+      <data key="xmin">184.99999996799997</data>
+      <data key="ymin">355.999999975</data>
+      <data key="xmax">234.99999996479997</data>
+      <data key="ymax">402.00000001999996</data>
+    </node>
+    <node id="room-w">
+      <data key="label">Storage</data>
+      <data key="xmin">184.99999996799997</data>
+      <data key="ymin">412.00000002099995</data>
+      <data key="xmax">372.99999995999997</data>
+      <data key="ymax">550.0000000549999</data>
+    </node>
+    <node id="room-m">
+      <data key="label">Bedroom</data>
+      <data key="xmin">184.99999996800005</data>
+      <data key="ymin">427.73555406852853</data>
+      <data key="xmax">493.0000000127998</data>
+      <data key="ymax">922.9999999609984</data>
+    </node>
+    <node id="room-o">
+      <data key="label">Outdoor</data>
+      <data key="xmin">509.00000004000003</data>
+      <data key="ymin">750.999999964</data>
+      <data key="xmax">759.0000000240001</data>
+      <data key="ymax">863.999999945</data>
+    </node>
+    <node id="room-u">
+      <data key="label">Storage</data>
+      <data key="xmin">774.0000000432</data>
+      <data key="ymin">749.999999974</data>
+      <data key="xmax">827.0000000639999</data>
+      <data key="ymax">852.9999999539999</data>
+    </node>
+    <node id="room-u2">
+      <data key="label">Room</data>
+      <data key="xmin">612.9999999648</data>
+      <data key="ymin">84.999999958</data>
+      <data key="xmax">682.0000000128</data>
+      <data key="ymax">227.99999994200004</data>
+    </node>
+    <node id="item-001">
+      <data key="label">Bathtub</data>
+      <data key="xmin">185.999999976</data>
+      <data key="ymin">86.000000049</data>
+      <data key="xmax">324.9999999792</data>
+      <data key="ymax">157.000000046</data>
+    </node>
+    <node id="item-002">
+      <data key="label">Toilet</data>
+      <data key="xmin">183.99999996</data>
+      <data key="ymin">171.000000007</data>
+      <data key="xmax">246.99999996</data>
+      <data key="ymax">219.000000032</data>
+    </node>
+    <node id="item-003">
+      <data key="label">Sink</data>
+      <data key="xmin">185.999999976</data>
+      <data key="ymin">249.000000035</data>
+      <data key="xmax">238.9999999968</data>
+      <data key="ymax">348.000000055</data>
+    </node>
+    <node id="item-004">
+      <data key="label">Dryer</data>
+      <data key="xmin">613.9999999728</data>
+      <data key="ymin">90.99999999900001</data>
+      <data key="xmax">674.9999999568</data>
+      <data key="ymax">155.999999955</data>
+    </node>
+    <node id="item-005">
+      <data key="label">Washer</data>
+      <data key="xmin">613.9999999728</data>
+      <data key="ymin">161.00000000600002</data>
+      <data key="xmax">674.9999999568</data>
+      <data key="ymax">222.00000000199998</data>
+    </node>
+    <node id="item-006">
+      <data key="label">Cabinet</data>
+      <data key="xmin">773.0000000352</data>
+      <data key="ymin">84.999999958</data>
+      <data key="xmax">826.0000000559999</data>
+      <data key="ymax">129.99999991200002</data>
+    </node>
+    <node id="item-007">
+      <data key="label">Refrigerator</data>
+      <data key="xmin">754.999999992</data>
+      <data key="ymin">130.000000013</data>
+      <data key="xmax">825.9999999552</data>
+      <data key="ymax">199.00000003000002</data>
+    </node>
+    <node id="item-008">
+      <data key="label">Stove</data>
+      <data key="xmin">766.9999999872</data>
+      <data key="ymin">236.999999953</data>
+      <data key="xmax">823.9999999391999</data>
+      <data key="ymax">301.999999909</data>
+    </node>
+    <node id="item-009">
+      <data key="label">Dishwasher</data>
+      <data key="xmin">627.999999984</data>
+      <data key="ymin">323.000000002</data>
+      <data key="xmax">678.9999999888</data>
+      <data key="ymax">382.000000018</data>
+    </node>
+    <node id="item-010">
+      <data key="label">Sink</data>
+      <data key="xmin">683.0000000207999</data>
+      <data key="ymin">333.00000000299997</data>
+      <data key="xmax">754.999999992</data>
+      <data key="ymax">379.00000004799995</data>
+    </node>
+    <node id="item-011">
+      <data key="label">WaterHeater</data>
+      <data key="xmin">778.9999999823999</data>
+      <data key="ymin">804.00000004</data>
+      <data key="xmax">823.9999999391999</data>
+      <data key="ymax">848.9999999940001</data>
+    </node>
+    <node id="item-012">
+      <data key="label">Doors</data>
+      <data key="xmin">515.9999999952</data>
+      <data key="ymin">68.000000027</data>
+      <data key="xmax">600.9999999695999</data>
+      <data key="ymax">140.000000014</data>
+    </node>
+    <node id="item-013">
+      <data key="label">Doors</data>
+      <data key="xmin">283.9999999536</data>
+      <data key="ymin">340.00000003400004</data>
+      <data key="xmax">358.99999994880005</data>
+      <data key="ymax">403.00000001</data>
+    </node>
+    <node id="item-014">
+      <data key="label">Doors</data>
+      <data key="xmin">230.00000002559997</data>
+      <data key="ymin">361.00000002599995</data>
+      <data key="xmax">266.0000000112</data>
+      <data key="ymax">402.00000001999996</data>
+    </node>
+    <node id="item-015">
+      <data key="label">Doors</data>
+      <data key="xmin">375.999999984</data>
+      <data key="ymin">424.00000000200004</data>
+      <data key="xmax">436.99999996800005</data>
+      <data key="ymax">501.0000000400001</data>
+    </node>
+    <node id="item-016">
+      <data key="label">Doors</data>
+      <data key="xmin">220.00000004639998</data>
+      <data key="ymin">544.0000000140001</data>
+      <data key="xmax">292.0000000176</data>
+      <data key="ymax">602.00000004</data>
+    </node>
+    <node id="item-017">
+      <data key="label">Doors</data>
+      <data key="xmin">594.0000000144</data>
+      <data key="ymin">738.9999999830001</data>
+      <data key="xmax">714.9999999744</data>
+      <data key="ymax">753.9999999339999</data>
+    </node>
+    <node id="item-018">
+      <data key="label">Doors</data>
+      <data key="xmin">754.999999992</data>
+      <data key="ymin">767.0000000059999</data>
+      <data key="xmax">767.9999999952</data>
+      <data key="ymax">836.000000023</data>
+    </node>
+    <node id="item-021">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">591.9999999984</data>
+      <data key="ymin">240.00000002399997</data>
+      <data key="xmax">607.0000000176</data>
+      <data key="ymax">324.999999982</data>
+    </node>
+    <node id="item-022">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">678.9999999888</data>
+      <data key="ymin">144.999999964</data>
+      <data key="xmax">693.0</data>
+      <data key="ymax">219.999999921</data>
+    </node>
+    <node id="item-023">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">601.9999999776</data>
+      <data key="ymin">413.000000011</data>
+      <data key="xmax">784.9999999296</data>
+      <data key="ymax">425.999999982</data>
+    </node>
+    <node id="item-024">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">472.00000004640003</data>
+      <data key="ymin">400.00000004000003</data>
+      <data key="xmax">597.0000000384</data>
+      <data key="ymax">418.00000006199997</data>
+    </node>
+    <node id="item-025">
+      <data key="label">Window</data>
+      <data key="xmin">366.00000000480003</data>
+      <data key="ymin">68.000000027</data>
+      <data key="xmax">469.0000000224</data>
+      <data key="ymax">85.000000059</data>
+    </node>
+    <node id="item-026">
+      <data key="label">Window</data>
+      <data key="xmin">695.0000000160002</data>
+      <data key="ymin">68.000000027</data>
+      <data key="xmax">767.9999999952</data>
+      <data key="ymax">85.000000059</data>
+    </node>
+    <node id="item-027">
+      <data key="label">Window</data>
+      <data key="xmin">249.99999998400003</data>
+      <data key="ymin">921.9999999710001</data>
+      <data key="xmax">417.00000000960006</data>
+      <data key="ymax">939.9999999930001</data>
+    </node>
+    <edge source="room-b" target="item-001">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-b" target="item-002">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-b" target="item-003">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-u2" target="item-004">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-u2" target="item-005">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-k" target="item-006">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-k" target="item-007">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-k" target="item-008">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-k" target="item-009">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-k" target="item-010">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-u" target="item-011">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-b" target="item-013">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-d" target="item-013">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-s" target="item-014">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-d" target="item-014">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-m" target="item-015">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-d" target="item-015">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-m" target="item-016">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-w" target="item-016">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-l" target="item-017">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-o" target="item-017">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-o" target="item-018">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-u" target="item-018">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-k" target="item-021">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-d" target="item-021">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-k" target="item-022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-u2" target="item-022">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-k" target="item-023">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-l" target="item-023">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-d" target="item-024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-l" target="item-024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="room-k" target="item-026">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-m" target="item-027">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-d" target="item-025">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="room-d" target="item-012">
+      <data key="edge_label">connected_to</data>
+    </edge>
+  </graph>
+</graphml>

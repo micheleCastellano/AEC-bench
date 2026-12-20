@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="e727c108f1">
+      <data key="label">Storage</data>
+      <data key="xmin">127.0</data>
+      <data key="ymin">188.0</data>
+      <data key="xmax">462.0</data>
+      <data key="ymax">708.0</data>
+      <data key="meta.text">["19"]</data>
+    </node>
+    <node id="7d1365a05a">
+      <data key="label">Garage</data>
+      <data key="xmin">484.0</data>
+      <data key="ymin">188.0</data>
+      <data key="xmax">1125.9999999999998</data>
+      <data key="ymax">707.0</data>
+      <data key="meta.text">["38.5"]</data>
+    </node>
+    <node id="a2c88ca290">
+      <data key="label">Doors</data>
+      <data key="xmin">245.0</data>
+      <data key="ymin">81.0</data>
+      <data key="xmax">334.0</data>
+      <data key="ymax">191.0</data>
+    </node>
+    <node id="11c1cd7180">
+      <data key="label">Doors</data>
+      <data key="xmin">524.0</data>
+      <data key="ymin">140.99999999999997</data>
+      <data key="xmax">769.0</data>
+      <data key="ymax">193.0</data>
+    </node>
+    <node id="d97c4baa86">
+      <data key="label">Doors</data>
+      <data key="xmin">832.0</data>
+      <data key="ymin">140.99999999999997</data>
+      <data key="xmax">1079.9999999999998</data>
+      <data key="ymax">193.0</data>
+    </node>
+    <node id="c616466bec">
+      <data key="label">Window</data>
+      <data key="xmin">98.0</data>
+      <data key="ymin">253.0</data>
+      <data key="xmax">123.0</data>
+      <data key="ymax">371.0</data>
+    </node>
+    <node id="a1753896de">
+      <data key="label">Window</data>
+      <data key="xmin">97.0</data>
+      <data key="ymin">520.9999999999999</data>
+      <data key="xmax">125.00000000000001</data>
+      <data key="ymax">645.0</data>
+    </node>
+    <edge source="e727c108f1" target="a2c88ca290">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="7d1365a05a" target="11c1cd7180">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="7d1365a05a" target="d97c4baa86">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="e727c108f1" target="c616466bec">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="e727c108f1" target="a1753896de">
+      <data key="edge_label">contains</data>
+    </edge>
+  </graph>
+</graphml>

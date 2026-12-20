@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="xmin" for="node" attr.name="xmin" attr.type="double" />
+  <key id="ymin" for="node" attr.name="ymin" attr.type="double" />
+  <key id="xmax" for="node" attr.name="xmax" attr.type="double" />
+  <key id="ymax" for="node" attr.name="ymax" attr.type="double" />
+  <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
+  <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="r40-001">
+      <data key="label">Bedroom</data>
+      <data key="xmin">124.683</data>
+      <data key="ymin">197.405405374</data>
+      <data key="xmax">714.9090000000001</data>
+      <data key="ymax">624.518918892</data>
+      <data key="meta.text">["154"]</data>
+    </node>
+    <node id="r40-002">
+      <data key="label">Room</data>
+      <data key="xmin">609.96</data>
+      <data key="ymin">192.021621662</data>
+      <data key="xmax">779.493</data>
+      <data key="ymax">629.005405457</data>
+      <data key="meta.text">["50"]</data>
+    </node>
+    <node id="i40-003">
+      <data key="label">Bed</data>
+      <data key="xmin">124.683</data>
+      <data key="ymin">287.135135097</data>
+      <data key="xmax">360.594</data>
+      <data key="ymax">494.410810748</data>
+    </node>
+    <node id="i40-004">
+      <data key="label">Nightstand</data>
+      <data key="xmin">130.962</data>
+      <data key="ymin">237.78378379499998</data>
+      <data key="xmax">165.048</data>
+      <data key="ymax">282.648648698</data>
+    </node>
+    <node id="i40-005">
+      <data key="label">Nightstand</data>
+      <data key="xmin">130.962</data>
+      <data key="ymin">496.20540537400007</data>
+      <data key="xmax">165.048</data>
+      <data key="ymax">541.0702702770001</data>
+    </node>
+    <node id="i40-006">
+      <data key="label">Plant</data>
+      <data key="xmin">516.672</data>
+      <data key="ymin">204.583783795</data>
+      <data key="xmax">585.741</data>
+      <data key="ymax">270.08648648199994</data>
+    </node>
+    <node id="i40-007">
+      <data key="label">Stairs</data>
+      <data key="xmin">335.47799999999995</data>
+      <data key="ymin">533.891891856</data>
+      <data key="xmax">533.715</data>
+      <data key="ymax">624.518918892</data>
+    </node>
+    <node id="i40-008">
+      <data key="label">Armchair</data>
+      <data key="xmin">679.9259999999999</data>
+      <data key="ymin">208.172972964</data>
+      <data key="xmax">754.377</data>
+      <data key="ymax">282.64864861500007</data>
+    </node>
+    <node id="i40-009">
+      <data key="label">Window</data>
+      <data key="xmin">592.02</data>
+      <data key="ymin">226.118918892</data>
+      <data key="xmax">609.96</data>
+      <data key="ymax">401.98918916900004</data>
+    </node>
+    <node id="i40-010">
+      <data key="label">Window</data>
+      <data key="xmin">624.312</data>
+      <data key="ymin">482.745945928</data>
+      <data key="xmax">688.896</data>
+      <data key="ymax">560.810810831</data>
+    </node>
+    <node id="i40-011">
+      <data key="label">Window</data>
+      <data key="xmin">566.0070000000001</data>
+      <data key="ymin">622.724324349</data>
+      <data key="xmax">654.81</data>
+      <data key="ymax">642.464864903</data>
+    </node>
+    <edge source="r40-001" target="i40-003">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-004">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-005">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-006">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-007">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-002" target="i40-008">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-009">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-010">
+      <data key="edge_label">contains</data>
+    </edge>
+    <edge source="r40-001" target="i40-011">
+      <data key="edge_label">contains</data>
+    </edge>
+  </graph>
+</graphml>
