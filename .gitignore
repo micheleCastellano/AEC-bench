@@ -9,6 +9,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .venv/
+.cuda-12.9/
+.cuda-tools/
 
 # generated datasets (data/all-images and data/graphml are tracked), checkpoints and results
 /data/aec_graphs*/

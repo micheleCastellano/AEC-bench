@@ -1,0 +1,56 @@
+1- yolo per identificare le stanze
+2- ocr che migliora la label
+3- yolo per identificare gli oggetti dentro 
+4- creare gli archi a partire da stanze e porte/openspace
+
+la stanza più piccola vince e ha il tavol v
+
+
+
+annotazione della lingua dell'immagine
+
+
+non consideriamo i bordi future work
+
+compilatio
+grammarly
+
+
+dire che tra 5 anni tutto cio non servirà più
+
+quanto ho etichettato il tempo come ho etichettato
+
+
+
+
+
+introduzione
+- tematizzazione del problema
+- molto raccontata
+- porta alla domanda di ricerca
+- dalle domande tecniche
+- contributi (fine dell'introduzione)
+
+background
+
+
+related works
+- knowledge graph
+- questo paper risolve questo problema 
+- to the best of our knoeldge nessuno ha fatto quello che abbiamo fatto noi
+
+
+
+
+metodi 30%
+- relationformer
+- parti modulari
+
+
+risultati e discussione 30%
+
+
+conclusion
+
+future works
+limitations

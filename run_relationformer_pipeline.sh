@@ -3,19 +3,22 @@
 #
 # Environment overrides:
 #   ENV_DIR, TORCH_INDEX, EXP, BATCH, WORKERS, DEFORM_ATTN_IMPL
+# Install the native CUDA operator first with:
+#   bash install_relationformer_cuda.sh
 set -euo pipefail
 
 cd "$(dirname "$0")"
 
 ENV_DIR=${ENV_DIR:-methods/relationformer/.venv}
 ENV_DIR=$(realpath -m "$ENV_DIR")
-TORCH_INDEX=${TORCH_INDEX:-https://download.pytorch.org/whl/cu129}
+TORCH_INDEX=${TORCH_INDEX:-https://download.pytorch.org/whl/cu130}
 EXP=${EXP:-run1}
-BATCH=${BATCH:-4}
+BATCH=${BATCH:-1}
 WORKERS=${WORKERS:-8}
 DATA_ROOT=${DATA_ROOT:-./data/aec_graphs}
 CHECKPOINT_DIR="trained_weights/relationformer/runs/$EXP"
 RESULTS_DIR="results/relationformer/$EXP"
+export PYTORCH_CUDA_ALLOC_CONF=${PYTORCH_CUDA_ALLOC_CONF:-expandable_segments:True}
 
 mkdir -p logs
 
@@ -47,22 +50,13 @@ print(
 )
 PY
 
-if "$ENV_DIR/bin/python" -c "import MultiScaleDeformableAttention" >/dev/null 2>&1; then
+if "$ENV_DIR/bin/python" -c \
+    "import torch; import MultiScaleDeformableAttention" >/dev/null 2>&1; then
     echo ">>> Reusing compiled deformable-attention operator"
 else
-    NVCC=${NVCC:-}
-    if [ -z "$NVCC" ]; then
-        NVCC=$(command -v nvcc || true)
-    fi
-    if [ -n "$NVCC" ] && [ -n "${CUDA_HOME:-}" ]; then
-        echo ">>> Compiling deformable-attention operator with $NVCC"
-        (
-            cd methods/relationformer/models/ops
-            FORCE_CUDA=1 "$ENV_DIR/bin/python" setup.py build install
-        )
-    else
-        echo ">>> nvcc/CUDA_HOME unavailable; using the supported PyTorch deformable-attention fallback"
-    fi
+    echo ">>> MultiScaleDeformableAttention is unavailable" >&2
+    echo ">>> Run: bash install_relationformer_cuda.sh" >&2
+    exit 1
 fi
 
 echo ">>> Running preprocessing into $DATA_ROOT"
