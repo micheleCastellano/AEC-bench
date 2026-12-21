@@ -55,11 +55,11 @@ MODEL:
     NORM_REL_EMB: True
 
 TRAIN:
-  EPOCHS: 300                       # ~84 training plans: ~21 iterations per epoch with batch 4
+  EPOCHS: 30                       # ~84 training plans: ~21 iterations per epoch with batch 4
   LR: 1e-4
   LR_BACKBONE: 3e-5
   WEIGHT_DECAY: 1e-4
-  LR_DROP: 225                      # StepLR step (epochs), 3/4 of EPOCHS as 60/80 in the paper
+  LR_DROP: 20                      # StepLR step (epochs), 3/4 of EPOCHS as 60/80 in the paper
   CLIP_MAX_NORM: 0.1
   AMP: ''                           # '' (fp32) | bf16 | fp16
   PRETRAIN: ''                      # checkpoint to fine-tune from (model weights only)
