@@ -1,7 +1,30 @@
+PROMPT
+leggi:
+- AEC-bench/doc/descrizione-progetto.md
+- AEC-bench/doc/regole-annotazione.txt
+- AEC-bench/doc/PIPELINE.md
+
+
+implementare il secondo metodo, modulare, così composto
 1- yolo per identificare le stanze
-2- ocr che migliora la label
-3- yolo per identificare gli oggetti dentro 
-4- creare gli archi a partire da stanze e porte/openspace
+2- ocr che migliora l'identificazione della label per le stanze (classificazione delle stanze) quando questa è presente e quindi serve fare un mapping hardcoded. in futuro si potra inserire una chiama ad un'api di traduzione.
+3- un altro yolo per identificare gli oggetti dentro: se un'oggetto si trova dentro due bounding box, vince la stanza con maggiore IoU
+4- creare gli archi in maniera deterministica una volta conosciute stanze, porte/openspace, oggetti
+
+fammi delle domande per chiarire il requisito
+
+
+
+
+
+
+implementare il secondo metodo, modulare, così composto
+1- yolo per identificare le stanze
+2- ocr che migliora l'identificazione della label per le stanze (classificazione delle stanze) quando questa è presente e quindi serve fare un mapping hardcoded. in futuro si potra inserire una chiama ad un'api di traduzione.
+3- un altro yolo per identificare gli oggetti dentro: se un'oggetto si trova dentro due bounding box, vince la stanza con maggiore IoU
+4- creare gli archi in maniera deterministica una volta conosciute stanze, porte/openspace, oggetti
+
+
 
 la stanza più piccola vince e ha il tavol v
 
