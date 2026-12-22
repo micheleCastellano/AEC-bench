@@ -77,3 +77,12 @@ conclusion
 
 future works
 limitations
+
+
+
+altri controlli
+- un nodo deve avere una sola label
+- una porta deve essere sempre collegata ad almeno un nodo e massimo 2 nodi
+- un openspace deve essere collegato ad esattamente due nodi
+- un oggetto deve essere collegato ad esattamente una stanza
+- due stanze non possono essere direttamente collegate da un arco
