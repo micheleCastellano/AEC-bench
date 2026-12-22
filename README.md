@@ -37,7 +37,8 @@ aec2graph-preprocess --out ./data/aec_graphs_grouped --class-map configs/classes
 python -m methods.relationformer.train --exp-name run1                    # GPU da 8 GB: -b 1 --amp bf16
 python -m methods.relationformer.train --exp-name grouped1 --data-root ./data/aec_graphs_grouped
 
-# 3. valutazione sul test (metrics.json, predictions.npz, graphs/*.graphml in pixel originali)
+# 3. valutazione sul test (metrics.json, predictions.npz, graphs/*.graphml in pixel originali,
+#    overlays/*.png con il grafo predetto disegnato su ogni immagine; --no-overlays per disattivarli)
 python -m methods.relationformer.evaluate --checkpoint trained_weights/relationformer/runs/run1/best.pt \
     --split test --out results/relationformer/run1 --save-graphs
 aec2graph-evaluate --predictions results/relationformer/run1/predictions.npz --exclude-classes UnknownItem

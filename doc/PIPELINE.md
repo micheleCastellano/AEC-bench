@@ -47,6 +47,7 @@ aec2graph/                    pacchetto condiviso (pip install -e .), senza PyTo
   preprocess.py                 letterbox + split (`aec2graph-preprocess`)
   graphset.py dataset.py        lettura degli split, AECGraphDataset + augmentation (PyTorch)
   metrics.py pipeline.py        metriche, valutazione per fonte, scrittura dei GraphML in pixel originali
+  visualize.py                  overlay del grafo predetto sull'immagine
   evaluate.py compare.py        `aec2graph-evaluate`, `aec2graph-compare`
 configs/classes/grouped.yaml  mappa delle macro-classi
 methods/relationformer/       modello (copiato senza modifiche da PID2Graph-bench), train, evaluate, predict
@@ -180,6 +181,12 @@ grafo `undirected`), più le confidenze `score` sui nodi ed `edge_score` sugli a
 viene conservata nel GraphML.
 
 - `methods.relationformer.evaluate --save-graphs`: grafi dello split in `results/<metodo>/<run>/graphs/`;
+- `methods.relationformer.evaluate` (e `aec2graph-evaluate`) salva anche, per ogni immagine dello split,
+  `results/<metodo>/<run>/overlays/<immagine>.png`: il grafo predetto disegnato sull'immagine originale
+  ([aec2graph/visualize.py](../aec2graph/visualize.py)). Gli ambienti sono box semitrasparenti, gli oggetti box
+  vuoti, un colore per classe con etichetta e confidenza; gli archi collegano i centri dei box (blu
+  `connected_to`, verde `contains`, legenda in alto a destra). `--no-overlays` li disattiva. Se l'immagine
+  originale (`meta.images`) non si trova più, si usa quella ridimensionata del dataset;
 - `methods.relationformer.predict`: qualunque immagine o cartella, anche fuori dal dataset.
 
 ## 10. Metriche ([aec2graph/metrics.py](../aec2graph/metrics.py))

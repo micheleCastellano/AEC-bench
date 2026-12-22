@@ -59,11 +59,13 @@ def test_preprocess_and_graphml_round_trip(tmp_path):
     # a perfect prediction is written back in pixels of the original image
     gt = {k: np.asarray(sample[k]) for k in ('boxes', 'labels', 'edges')}
     pred = {**gt, 'scores': np.ones(3), 'edge_scores': np.ones(2)}
-    res = run_evaluation({0: pred}, test, 0.5, out=str(tmp_path / 'res'), save_graphs=True)
+    res = run_evaluation({0: pred}, test, 0.5, out=str(tmp_path / 'res'), save_graphs=True, save_overlays=True)
     assert res['plans']['all']['edge_mAP'] == pytest.approx(1.0) and set(res['plans']) == {'all', '1000'}
     b, labels, edges = read_graphml(tmp_path / 'res' / 'graphs' / (sample['image'][:-4] + '.graphml'))
     np.testing.assert_allclose(b, boxes[sample['image'][:-4]], atol=0.01)
     assert labels == ['Kitchen', 'Doors', 'Stove'] and edges.tolist() == [[0, 1, 1], [0, 2, 2]]
+    overlay = Image.open(tmp_path / 'res' / 'overlays' / (sample['image'][:-4] + '.png'))
+    assert overlay.size == (800, 400) and len(set(overlay.getdata())) > 1  # drawn on the original image
 
 
 def test_unknown_labels_are_rejected(tmp_path):

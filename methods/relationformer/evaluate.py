@@ -35,6 +35,8 @@ def parse_args():
     p.add_argument('--workers', type=int, default=4)
     p.add_argument('--out', default=None, help='output directory for metrics.json and graphs')
     p.add_argument('--save-graphs', action='store_true')
+    p.add_argument('--no-overlays', action='store_true',
+                   help='do not write <out>/overlays/<image>.png (predicted graph drawn on every image)')
     p.add_argument('--device', default='cuda')
     return p.parse_args()
 
@@ -58,7 +60,8 @@ def main():
     if args.out:
         save_predictions(os.path.join(args.out, 'predictions.npz'), preds, dataset)
     run_evaluation(preds, dataset, config.EVAL.IOU_THRESH, out=args.out, save_graphs=args.save_graphs,
-                   settings={'checkpoint': args.checkpoint}, exclude_classes=args.exclude_classes)
+                   settings={'checkpoint': args.checkpoint}, exclude_classes=args.exclude_classes,
+                   save_overlays=not args.no_overlays)
 
 
 if __name__ == '__main__':

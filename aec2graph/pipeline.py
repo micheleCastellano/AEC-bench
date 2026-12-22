@@ -19,6 +19,7 @@ import numpy as np
 
 from .graphml import write_graphml
 from .metrics import SUMMARY_KEYS, GraphEvaluator
+from .visualize import draw_graph, sample_image
 
 LEVEL = 'plans'
 EXCL_SUFFIX = '_excl'
@@ -82,6 +83,19 @@ def write_graphs(preds, dataset, out_dir):
         write_graphml(os.path.join(folder, os.path.splitext(sample['image'])[0] + '.graphml'), g['boxes'],
                       g['labels'], g['edges'], dataset.meta['node_classes'], dataset.meta['edge_classes'],
                       node_scores=g['scores'], edge_scores=g['edge_scores'])
+
+
+def write_overlays(preds, dataset, out_dir):
+    """``{dataset index: prediction}`` -> ``<out_dir>/overlays/<image name>.png``: the predicted graph drawn on
+    the original image."""
+    folder = os.path.join(out_dir, 'overlays')
+    os.makedirs(folder, exist_ok=True)
+    meta = dataset.meta
+    for idx, pred in preds.items():
+        sample = dataset.samples[idx]
+        overlay = draw_graph(sample_image(dataset, sample), to_original(pred, sample), meta['node_classes'],
+                             meta['room_classes'], meta['edge_classes'])
+        overlay.save(os.path.join(folder, os.path.splitext(sample['image'])[0] + '.png'))
 
 
 def format_table(title, results, name_header='source'):

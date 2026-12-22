@@ -17,7 +17,7 @@ import os
 import numpy as np
 
 from .graphset import GraphSet
-from .pipeline import LEVELS, evaluate_predictions, format_table, write_graphs
+from .pipeline import LEVELS, evaluate_predictions, format_table, write_graphs, write_overlays
 
 PRED_FIELDS = ('boxes', 'labels', 'scores', 'edges', 'edge_scores')
 
@@ -43,9 +43,11 @@ def load_predictions(path, dataset):
     return preds
 
 
-def run_evaluation(preds, dataset, iou_thr, out=None, save_graphs=False, settings=None, exclude_classes=()):
-    """Evaluate ``{dataset index: prediction}``, print the tables and (if ``out``) write ``metrics.json`` and
-    the GraphML files. ``settings`` are added to the ``settings`` entry of ``metrics.json``."""
+def run_evaluation(preds, dataset, iou_thr, out=None, save_graphs=False, settings=None, exclude_classes=(),
+                   save_overlays=False):
+    """Evaluate ``{dataset index: prediction}``, print the tables and (if ``out``) write ``metrics.json``, the
+    GraphML files (``save_graphs``) and the overlays of the predicted graphs on the images (``save_overlays``).
+    ``settings`` are added to the ``settings`` entry of ``metrics.json``."""
     exclude_classes = tuple(exclude_classes or ())
     results = evaluate_predictions(preds, dataset, iou_thr, exclude_classes=exclude_classes)
     for level in LEVELS:
@@ -59,6 +61,8 @@ def run_evaluation(preds, dataset, iou_thr, out=None, save_graphs=False, setting
         os.makedirs(out, exist_ok=True)
         if save_graphs:
             write_graphs(preds, dataset, out)
+        if save_overlays:
+            write_overlays(preds, dataset, out)
         with open(os.path.join(out, 'metrics.json'), 'w') as f:
             json.dump(results, f, indent=2)
         print(f'\nMetrics written to {os.path.join(out, "metrics.json")}')
@@ -75,6 +79,8 @@ def parse_args(argv=None):
     p.add_argument('--exclude-classes', nargs='*', default=[], help='node classes ignored by the plans_excl level')
     p.add_argument('--out', default=None, help='output directory for metrics.json and graphs')
     p.add_argument('--save-graphs', action='store_true')
+    p.add_argument('--no-overlays', action='store_true',
+                   help='do not write <out>/overlays/<image>.png (predicted graph drawn on every image)')
     return p.parse_args(argv)
 
 
@@ -84,7 +90,7 @@ def main(argv=None):
     preds = load_predictions(args.predictions, dataset)
     print(f'{args.split}: {len(preds)}/{len(dataset)} plans with predictions')
     run_evaluation(preds, dataset, args.iou_thresh, out=args.out, save_graphs=args.save_graphs,
-                   exclude_classes=args.exclude_classes)
+                   exclude_classes=args.exclude_classes, save_overlays=not args.no_overlays)
 
 
 if __name__ == '__main__':
