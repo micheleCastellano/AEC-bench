@@ -8,13 +8,6 @@
   <key id="meta.text" for="node" attr.name="meta.text" attr.type="string" />
   <key id="edge_label" for="edge" attr.name="edge_label" attr.type="string" />
   <graph edgedefault="undirected">
-    <node id="room-d">
-      <data key="label">DiningRoom</data>
-      <data key="xmin">334.99999995839994</data>
-      <data key="ymin">84.54193192682197</data>
-      <data key="xmax">596.9999999375997</data>
-      <data key="ymax">401.99999991900086</data>
-    </node>
     <node id="room-k">
       <data key="label">Kitchen</data>
       <data key="xmin">598.9999999536</data>
@@ -31,10 +24,10 @@
     </node>
     <node id="room-b">
       <data key="label">Bathroom</data>
-      <data key="xmin">183.99999996</data>
-      <data key="ymin">84.999999958</data>
-      <data key="xmax">328.00000000320006</data>
-      <data key="ymax">349.999999934</data>
+      <data key="xmin">185.10422813989578</data>
+      <data key="ymin">83.34365768815347</data>
+      <data key="xmax">355.77133872762636</data>
+      <data key="ymax">400.90491902728144</data>
     </node>
     <node id="room-s">
       <data key="label">Storage</data>
@@ -253,6 +246,27 @@
       <data key="xmax">417.00000000960006</data>
       <data key="ymax">939.9999999930001</data>
     </node>
+    <node id="u3v8QyVGFu">
+      <data key="label">DiningRoom</data>
+      <data key="xmin">334.54392601933506</data>
+      <data key="ymin">81.51324085750326</data>
+      <data key="xmax">603.707440100882</data>
+      <data key="ymax">404.16981925178663</data>
+    </node>
+    <node id="sV6CliJo8W">
+      <data key="label">HallWay</data>
+      <data key="xmin">303.9764606977725</data>
+      <data key="ymin">339.6385035729294</data>
+      <data key="xmax">430.4918032786886</data>
+      <data key="ymax">473.7957124842367</data>
+    </node>
+    <node id="6sKv8PNkx0">
+      <data key="label">OpenSpace</data>
+      <data key="xmin">372.7532576712904</data>
+      <data key="ymin">348.12946616225304</data>
+      <data key="xmax">429.64270701975613</data>
+      <data key="ymax">410.1134930643127</data>
+    </node>
     <edge source="room-b" target="item-001">
       <data key="edge_label">contains</data>
     </edge>
@@ -289,19 +303,10 @@
     <edge source="room-b" target="item-013">
       <data key="edge_label">connected_to</data>
     </edge>
-    <edge source="room-d" target="item-013">
-      <data key="edge_label">connected_to</data>
-    </edge>
     <edge source="room-s" target="item-014">
       <data key="edge_label">connected_to</data>
     </edge>
-    <edge source="room-d" target="item-014">
-      <data key="edge_label">connected_to</data>
-    </edge>
     <edge source="room-m" target="item-015">
-      <data key="edge_label">connected_to</data>
-    </edge>
-    <edge source="room-d" target="item-015">
       <data key="edge_label">connected_to</data>
     </edge>
     <edge source="room-m" target="item-016">
@@ -325,9 +330,6 @@
     <edge source="room-k" target="item-021">
       <data key="edge_label">connected_to</data>
     </edge>
-    <edge source="room-d" target="item-021">
-      <data key="edge_label">connected_to</data>
-    </edge>
     <edge source="room-k" target="item-022">
       <data key="edge_label">connected_to</data>
     </edge>
@@ -340,9 +342,6 @@
     <edge source="room-l" target="item-023">
       <data key="edge_label">connected_to</data>
     </edge>
-    <edge source="room-d" target="item-024">
-      <data key="edge_label">connected_to</data>
-    </edge>
     <edge source="room-l" target="item-024">
       <data key="edge_label">connected_to</data>
     </edge>
@@ -352,10 +351,31 @@
     <edge source="room-m" target="item-027">
       <data key="edge_label">contains</data>
     </edge>
-    <edge source="room-d" target="item-025">
+    <edge source="room-b" target="item-014">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="u3v8QyVGFu" target="item-025">
       <data key="edge_label">contains</data>
     </edge>
-    <edge source="room-d" target="item-012">
+    <edge source="u3v8QyVGFu" target="item-012">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="u3v8QyVGFu" target="item-021">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="u3v8QyVGFu" target="item-024">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="sV6CliJo8W" target="item-013">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="sV6CliJo8W" target="item-015">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="sV6CliJo8W" target="6sKv8PNkx0">
+      <data key="edge_label">connected_to</data>
+    </edge>
+    <edge source="u3v8QyVGFu" target="6sKv8PNkx0">
       <data key="edge_label">connected_to</data>
     </edge>
   </graph>

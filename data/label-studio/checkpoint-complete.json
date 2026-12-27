@@ -6001,7 +6001,2138 @@
             }
         ],
         "file_upload": "838b5092-0000-0004-label-studio.json",
-        "drafts": [],
+        "drafts": [
+            {
+                "id": 217,
+                "user": "castellanomichele130@gmail.com",
+                "created_username": "castellanomichele130@gmail.com, 1",
+                "created_ago": "6 days, 3 hours",
+                "result": [
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 43.64384972,
+                            "y": 12.78309009,
+                            "width": 15.23417396,
+                            "height": 12.68243583,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bedroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "11.45"
+                            ]
+                        },
+                        "id": "bedroom-3",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 59.08389089,
+                            "y": 12.78309009,
+                            "width": 17.0869789,
+                            "height": 13.28636135,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bedroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "11.63"
+                            ]
+                        },
+                        "id": "bedroom-2",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 60.93669583,
+                            "y": 30.95118269,
+                            "width": 15.28564076,
+                            "height": 15.14846502,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bedroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "11.88"
+                            ]
+                        },
+                        "id": "bedroom-1",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 43.79825013,
+                            "y": 25.6165073,
+                            "width": 12.81523417,
+                            "height": 8.30397584,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bathroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "5.90"
+                            ]
+                        },
+                        "id": "main-bath",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 65.87750901,
+                            "y": 26.11977856,
+                            "width": 10.24189398,
+                            "height": 4.73074987,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bathroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "2.70"
+                            ]
+                        },
+                        "id": "ensuite",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.67987648,
+                            "y": 55.61147458,
+                            "width": 7.25681935,
+                            "height": 3.92551585,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bathroom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "1.53"
+                            ]
+                        },
+                        "id": "wc",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 56.5620175,
+                            "y": 24.40865627,
+                            "width": 6.5362841,
+                            "height": 21.74131857,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "HallWay"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "6.46"
+                            ]
+                        },
+                        "id": "hall-2",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.50386001,
+                            "y": 46.14997484,
+                            "width": 13.43283582,
+                            "height": 10.46804227,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "HallWay"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "5.23"
+                            ]
+                        },
+                        "id": "hall-1",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 43.79825013,
+                            "y": 34.07146452,
+                            "width": 13.02110139,
+                            "height": 17.31253145,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Kitchen"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "12.61"
+                            ]
+                        },
+                        "id": "kitchen",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 61.09109624,
+                            "y": 46.30095622,
+                            "width": 15.18270715,
+                            "height": 6.74383493,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Kitchen"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "5.66"
+                            ]
+                        },
+                        "id": "back-kitchen",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 8.340465413739492,
+                            "y": 32.09827206572448,
+                            "width": 34.01955739000001,
+                            "height": 28.988424760000004,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Outdoor"
+                            ]
+                        },
+                        "id": "terrace",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 21.241024903573884,
+                            "y": 45.78259496412429,
+                            "width": 26.299536800000002,
+                            "height": 14.292903880000003,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "DiningRoom"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "44.81"
+                            ]
+                        },
+                        "id": "dining",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 16.88111168000003,
+                            "y": 60.392551589999755,
+                            "width": 23.185436338497183,
+                            "height": 17.36285858,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "LivingRoom"
+                            ]
+                        },
+                        "id": "living",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 41.07050952,
+                            "y": 74.88676397,
+                            "width": 10.85949563,
+                            "height": 4.12682436,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Outdoor"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "2.10"
+                            ]
+                        },
+                        "id": "porch",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.55532681,
+                            "y": 59.68797182,
+                            "width": 13.48430262,
+                            "height": 18.01711122,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Room"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "12.67"
+                            ]
+                        },
+                        "id": "workshop",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 62.42923314,
+                            "y": 54.45395068,
+                            "width": 14.71950592,
+                            "height": 28.58580775,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Garage"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "23.56"
+                            ]
+                        },
+                        "id": "garage",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 78.07514153,
+                            "y": 58.93306492,
+                            "width": 12.35203294,
+                            "height": 24.91192753,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Outdoor"
+                            ]
+                        },
+                        "meta": {
+                            "text": [
+                                "17.76"
+                            ]
+                        },
+                        "id": "carport",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 56.04734946,
+                            "y": 22.34524409,
+                            "width": 3.65414308,
+                            "height": 4.88173125,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-bedroom-3",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 59.75295934,
+                            "y": 23.25113236,
+                            "width": 5.14668039,
+                            "height": 3.47257172,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-bedroom-2",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 60.67936181,
+                            "y": 31.15249119,
+                            "width": 3.55120947,
+                            "height": 3.6235531,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-bedroom-1",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.47400926,
+                            "y": 27.47861097,
+                            "width": 3.49974267,
+                            "height": 3.37191746,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-main-bath",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 68.3993824,
+                            "y": 30.69954706,
+                            "width": 3.49974267,
+                            "height": 1.9124308,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-ensuite",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.42254246,
+                            "y": 55.35983895,
+                            "width": 3.80854349,
+                            "height": 3.67388022,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-wc",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 56.92228513,
+                            "y": 42.52642174,
+                            "width": 3.9114771,
+                            "height": 3.87518873,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-halls",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 43.48944931,
+                            "y": 47.81077001,
+                            "width": 4.11734431,
+                            "height": 3.77453447,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-dining-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.21667524,
+                            "y": 47.6094615,
+                            "width": 3.75707669,
+                            "height": 3.97584298,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-hall-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 60.83376222,
+                            "y": 49.16960242,
+                            "width": 4.01441071,
+                            "height": 3.87518873,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-back-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 64.64230571,
+                            "y": 52.89380976,
+                            "width": 4.16881112,
+                            "height": 4.47911424,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-back-kitchen-garage",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 73.03139475,
+                            "y": 60.59386009,
+                            "width": 4.99227998,
+                            "height": 3.97584298,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-carport",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 64.69377252,
+                            "y": 82.83844992,
+                            "width": 10.34482759,
+                            "height": 1.20785103,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "door-garage",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 21.41019042999969,
+                            "y": 60.09058883000008,
+                            "width": 18.861087454657902,
+                            "height": 0.35228988000000155,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "opening-dining-living",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.09212558,
+                            "y": 51.78661298,
+                            "width": 0.66906845,
+                            "height": 4.83140413,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "opening-dining-hall",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 41.84251158,
+                            "y": 16.30598893,
+                            "width": 1.95573855,
+                            "height": 5.13336688,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-bedroom-3",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 63.2012352,
+                            "y": 10.92098641,
+                            "width": 5.35254761,
+                            "height": 2.01308505,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-bedroom-2",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 76.06793618,
+                            "y": 33.92048314,
+                            "width": 1.95573855,
+                            "height": 5.03271263,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-bedroom-1",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 41.84251158,
+                            "y": 27.5289381,
+                            "width": 1.95573855,
+                            "height": 3.47257172,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-main-bath",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 76.01646938,
+                            "y": 26.37141419,
+                            "width": 1.95573855,
+                            "height": 2.36537494,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-ensuite",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 42.0483788,
+                            "y": 36.99043785,
+                            "width": 1.85280494,
+                            "height": 6.99547056,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 29.64487905,
+                            "y": 44.48917967,
+                            "width": 8.80082347,
+                            "height": 1.81177655,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "window-dining-north",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 15.44004117,
+                            "y": 55.61147458,
+                            "width": 6.6392177,
+                            "height": 5.98892803,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-dining-west",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 16.05764282,
+                            "y": 68.24358329,
+                            "width": 6.43335049,
+                            "height": 6.84448918,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-living-west",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 27.27740607,
+                            "y": 77.50377453,
+                            "width": 7.97735461,
+                            "height": 1.86210367,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-living-south",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.86412764,
+                            "y": 74.23251132,
+                            "width": 4.73494596,
+                            "height": 4.52944137,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-workshop-angle",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.9886773,
+                            "y": 77.40312028,
+                            "width": 4.73494596,
+                            "height": 1.96275793,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-workshop-south",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 76.06793618,
+                            "y": 49.06894816,
+                            "width": 2.05867216,
+                            "height": 2.46602919,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-back-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 76.11940299,
+                            "y": 56.11474585,
+                            "width": 2.05867216,
+                            "height": 2.56668344,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Window"
+                            ]
+                        },
+                        "id": "window-garage",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 58.82655687,
+                            "y": 18.52038249,
+                            "width": 2.77920741,
+                            "height": 5.68696527,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Wardrobe"
+                            ]
+                        },
+                        "id": "wardrobe-bedroom-3",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 59.03242409,
+                            "y": 12.83341721,
+                            "width": 2.72774061,
+                            "height": 5.63663815,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Wardrobe"
+                            ]
+                        },
+                        "id": "wardrobe-bedroom-2",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 61.03962944,
+                            "y": 35.02767992,
+                            "width": 2.83067422,
+                            "height": 5.58631102,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Wardrobe"
+                            ]
+                        },
+                        "id": "wardrobe-bedroom-1",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 62.99536799,
+                            "y": 26.7740312,
+                            "width": 2.83067422,
+                            "height": 4.12682436,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Closet"
+                            ]
+                        },
+                        "id": "closet-hall-2",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 61.14256305,
+                            "y": 40.61399094,
+                            "width": 2.52187339,
+                            "height": 5.48565677,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Closet"
+                            ]
+                        },
+                        "id": "closet-low-hall-2",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 53.52547607,
+                            "y": 31.30347257,
+                            "width": 3.13947504,
+                            "height": 2.56668344,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Closet"
+                            ]
+                        },
+                        "id": "closet-main-bath",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.81266083,
+                            "y": 56.46703573,
+                            "width": 5.71281523,
+                            "height": 3.17060896,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Closet"
+                            ]
+                        },
+                        "id": "closet-vest",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 43.95265054,
+                            "y": 26.97533971,
+                            "width": 3.03654143,
+                            "height": 6.79416205,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Bathtub"
+                            ]
+                        },
+                        "id": "bathtub",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.96706125,
+                            "y": 31.50478108,
+                            "width": 2.36747298,
+                            "height": 2.21439356,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Sink"
+                            ]
+                        },
+                        "id": "sink-main-bath",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 66.13484303,
+                            "y": 27.27730247,
+                            "width": 2.21307257,
+                            "height": 2.31504781,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Sink"
+                            ]
+                        },
+                        "id": "sink-ensuite",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 72.72259393,
+                            "y": 27.47861097,
+                            "width": 3.34534225,
+                            "height": 3.27126321,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Shower"
+                            ]
+                        },
+                        "id": "shower",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 57.9516212,
+                            "y": 56.66834424,
+                            "width": 3.03654143,
+                            "height": 1.86210367,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Toilet"
+                            ]
+                        },
+                        "id": "toilet",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 45.75398868,
+                            "y": 34.2224459,
+                            "width": 5.04374678,
+                            "height": 2.46602919,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Sink"
+                            ]
+                        },
+                        "id": "sink-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 52.90787442,
+                            "y": 34.72571716,
+                            "width": 3.29387545,
+                            "height": 3.22093608,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Stove"
+                            ]
+                        },
+                        "id": "stove",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 46.88625836,
+                            "y": 40.46300956,
+                            "width": 5.66134843,
+                            "height": 5.43532964,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "TableWithChairs"
+                            ]
+                        },
+                        "id": "table-set-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 68.29644879,
+                            "y": 46.35128334,
+                            "width": 4.47761194,
+                            "height": 2.41570206,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Sink"
+                            ]
+                        },
+                        "id": "sink-back-kitchen",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 29.95367988,
+                            "y": 49.72320081,
+                            "width": 8.64642306,
+                            "height": 6.13990941,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "TableWithChairs"
+                            ]
+                        },
+                        "id": "table-set-dining",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 22.90272774,
+                            "y": 46.95520886,
+                            "width": 2.624807,
+                            "height": 7.70005033,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Cabinet"
+                            ]
+                        },
+                        "id": "cabinet-dining",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 44.36438497,
+                            "y": 56.46703573,
+                            "width": 3.03654143,
+                            "height": 5.88827378,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Fireplace"
+                            ]
+                        },
+                        "id": "fireplace",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 27.27740607,
+                            "y": 60.44287871,
+                            "width": 4.27174472,
+                            "height": 3.52289884,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Armchair"
+                            ]
+                        },
+                        "id": "armchair-north",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 23.05712815,
+                            "y": 64.92199295,
+                            "width": 3.55120947,
+                            "height": 4.12682436,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Armchair"
+                            ]
+                        },
+                        "id": "armchair-west",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 32.52702007,
+                            "y": 64.56970307,
+                            "width": 3.60267627,
+                            "height": 4.17715148,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Armchair"
+                            ]
+                        },
+                        "id": "armchair-east",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 27.74060731,
+                            "y": 65.17362859,
+                            "width": 3.55120947,
+                            "height": 3.42224459,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Table"
+                            ]
+                        },
+                        "id": "coffee-table",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 26.81420484,
+                            "y": 69.55208858,
+                            "width": 6.12454967,
+                            "height": 3.52289884,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Couch"
+                            ]
+                        },
+                        "id": "sofa",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 66.13484303,
+                            "y": 62.60694514,
+                            "width": 8.18322182,
+                            "height": 18.36940111,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Car"
+                            ]
+                        },
+                        "id": "car",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 50.43964433644812,
+                            "y": 31.527622674470813,
+                            "width": 2.5467759344176457,
+                            "height": 2.148957187612069,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Sink"
+                            ]
+                        },
+                        "id": "9SAffEwr4M",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 39.32083945241162,
+                            "y": 69.31701802024153,
+                            "width": 1.4105343511470139,
+                            "height": 4.012507838080069,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Cabinet"
+                            ]
+                        },
+                        "id": "UDiFbth3ZL",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 39.5905665301415,
+                            "y": 60.44612427000605,
+                            "width": 0.8052969234943227,
+                            "height": 8.633236753047393,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "SNA8S28psx",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 40.28622730134186,
+                            "y": 60.080974179484194,
+                            "width": 4.065240255921367,
+                            "height": 0.38288236395875686,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "3NffGkhzAY",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 42.370246725522435,
+                            "y": 69.52684645486612,
+                            "width": 3.9814581050014795,
+                            "height": 3.9459050201399606,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "Doors"
+                            ]
+                        },
+                        "id": "mcju8N0FaO",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 40.248552813495145,
+                            "y": 60.43325952299966,
+                            "width": 7.206123519089894,
+                            "height": 12.907961784668345,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "HallWay"
+                            ]
+                        },
+                        "id": "x8isYKqcSR",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1943,
+                        "original_height": 1987,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 47.355402637910615,
+                            "y": 63.054374700066816,
+                            "width": 0.43288531377685757,
+                            "height": 6.180173127407571,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "qi5xIYbUao",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "from_id": "bedroom-3",
+                        "to_id": "door-bedroom-3",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-2",
+                        "to_id": "door-bedroom-3",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "bedroom-2",
+                        "to_id": "door-bedroom-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-2",
+                        "to_id": "door-bedroom-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "bedroom-1",
+                        "to_id": "door-bedroom-1",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-2",
+                        "to_id": "door-bedroom-1",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "main-bath",
+                        "to_id": "door-main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-2",
+                        "to_id": "door-main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "ensuite",
+                        "to_id": "door-ensuite",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "bedroom-1",
+                        "to_id": "door-ensuite",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "wc",
+                        "to_id": "door-wc",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-1",
+                        "to_id": "door-wc",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-2",
+                        "to_id": "door-halls",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-1",
+                        "to_id": "door-halls",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "dining",
+                        "to_id": "door-dining-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "kitchen",
+                        "to_id": "door-dining-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-1",
+                        "to_id": "door-hall-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "kitchen",
+                        "to_id": "door-hall-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-1",
+                        "to_id": "door-back-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "back-kitchen",
+                        "to_id": "door-back-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "back-kitchen",
+                        "to_id": "door-back-kitchen-garage",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "garage",
+                        "to_id": "door-back-kitchen-garage",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "garage",
+                        "to_id": "door-carport",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "carport",
+                        "to_id": "door-carport",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "door-garage",
+                        "to_id": "garage",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "dining",
+                        "to_id": "opening-dining-living",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "opening-dining-living",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "dining",
+                        "to_id": "opening-dining-hall",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "hall-1",
+                        "to_id": "opening-dining-hall",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-bedroom-3",
+                        "to_id": "bedroom-3",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-bedroom-2",
+                        "to_id": "bedroom-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-bedroom-1",
+                        "to_id": "bedroom-1",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-main-bath",
+                        "to_id": "main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-ensuite",
+                        "to_id": "ensuite",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-kitchen",
+                        "to_id": "kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-dining-north",
+                        "to_id": "dining",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-dining-west",
+                        "to_id": "dining",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-living-west",
+                        "to_id": "living",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-living-south",
+                        "to_id": "living",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-workshop-angle",
+                        "to_id": "workshop",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-workshop-south",
+                        "to_id": "workshop",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-back-kitchen",
+                        "to_id": "back-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "window-garage",
+                        "to_id": "garage",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "wardrobe-bedroom-3",
+                        "to_id": "bedroom-3",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "wardrobe-bedroom-2",
+                        "to_id": "bedroom-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "wardrobe-bedroom-1",
+                        "to_id": "bedroom-1",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "closet-hall-2",
+                        "to_id": "hall-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "closet-low-hall-2",
+                        "to_id": "hall-2",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "closet-main-bath",
+                        "to_id": "main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "closet-vest",
+                        "to_id": "hall-1",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "bathtub",
+                        "to_id": "main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "main-bath",
+                        "to_id": "sink-main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "ensuite",
+                        "to_id": "sink-ensuite",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "ensuite",
+                        "to_id": "shower",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "wc",
+                        "to_id": "toilet",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "kitchen",
+                        "to_id": "sink-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "kitchen",
+                        "to_id": "stove",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "kitchen",
+                        "to_id": "table-set-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "back-kitchen",
+                        "to_id": "sink-back-kitchen",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "dining",
+                        "to_id": "table-set-dining",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "cabinet-dining",
+                        "to_id": "dining",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "fireplace",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "armchair-north",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "armchair-west",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "armchair-east",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "coffee-table",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "living",
+                        "to_id": "sofa",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "garage",
+                        "to_id": "car",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "9SAffEwr4M",
+                        "to_id": "main-bath",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "3NffGkhzAY",
+                        "to_id": "dining",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "SNA8S28psx",
+                        "to_id": "living",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "SNA8S28psx",
+                        "to_id": "x8isYKqcSR",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "UDiFbth3ZL",
+                        "to_id": "x8isYKqcSR",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "mcju8N0FaO",
+                        "to_id": "x8isYKqcSR",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "mcju8N0FaO",
+                        "to_id": "porch",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "qi5xIYbUao",
+                        "to_id": "workshop",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "qi5xIYbUao",
+                        "to_id": "x8isYKqcSR",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "terrace",
+                        "to_id": "window-dining-north",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "dining",
+                        "to_id": "3NffGkhzAY",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "x8isYKqcSR",
+                        "to_id": "3NffGkhzAY",
+                        "type": "relation",
+                        "direction": "right"
+                    }
+                ],
+                "lead_time": 81.683,
+                "was_postponed": false,
+                "import_id": null,
+                "created_at": "2026-12-21T16:45:00.911085Z",
+                "updated_at": "2026-12-21T16:45:13.357799Z",
+                "task": 246,
+                "annotation": 52
+            }
+        ],
         "predictions": [],
         "data": {
             "image": "\/data\/local-files\/?d=all-images%5C0000-0004.png"
@@ -14555,26 +16686,6 @@
                         "original_height": 1010,
                         "image_rotation": 0,
                         "value": {
-                            "x": 33.23412697999999,
-                            "y": 8.370488309586335,
-                            "width": 25.992063489999968,
-                            "height": 31.43149188041375,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "DiningRoom"
-                            ]
-                        },
-                        "id": "room-d",
-                        "from_name": "room",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 1008,
-                        "original_height": 1010,
-                        "image_rotation": 0,
-                        "value": {
                             "x": 59.42460317,
                             "y": 8.41584158,
                             "width": 22.61904762,
@@ -14615,10 +16726,10 @@
                         "original_height": 1010,
                         "image_rotation": 0,
                         "value": {
-                            "x": 18.25396825,
-                            "y": 8.41584158,
-                            "width": 14.28571429,
-                            "height": 26.23762376,
+                            "x": 18.363514696418232,
+                            "y": 8.251847295856779,
+                            "width": 16.931260971005024,
+                            "height": 31.441709043478017,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "Bathroom"
@@ -15251,6 +17362,66 @@
                         "origin": "manual"
                     },
                     {
+                        "original_width": 1008,
+                        "original_height": 1010,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 33.18888154953721,
+                            "y": 8.070617906683491,
+                            "width": 26.70272957158204,
+                            "height": 31.946195880622113,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "DiningRoom"
+                            ]
+                        },
+                        "id": "u3v8QyVGFu",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1008,
+                        "original_height": 1010,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 30.1563949104933,
+                            "y": 33.62757461118113,
+                            "width": 12.551125256043266,
+                            "height": 13.282891971416555,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "HallWay"
+                            ]
+                        },
+                        "id": "sV6CliJo8W",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1008,
+                        "original_height": 1010,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 36.979489848342304,
+                            "y": 34.4682639764607,
+                            "width": 5.643794578220806,
+                            "height": 6.137032366540559,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "6sKv8PNkx0",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
                         "from_id": "room-b",
                         "to_id": "item-001",
                         "type": "relation",
@@ -15359,15 +17530,6 @@
                         ]
                     },
                     {
-                        "from_id": "room-d",
-                        "to_id": "item-013",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
                         "from_id": "room-s",
                         "to_id": "item-014",
                         "type": "relation",
@@ -15377,25 +17539,7 @@
                         ]
                     },
                     {
-                        "from_id": "room-d",
-                        "to_id": "item-014",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
                         "from_id": "room-m",
-                        "to_id": "item-015",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "room-d",
                         "to_id": "item-015",
                         "type": "relation",
                         "direction": "right",
@@ -15467,15 +17611,6 @@
                         ]
                     },
                     {
-                        "from_id": "room-d",
-                        "to_id": "item-021",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
                         "from_id": "room-k",
                         "to_id": "item-022",
                         "type": "relation",
@@ -15512,15 +17647,6 @@
                         ]
                     },
                     {
-                        "from_id": "room-d",
-                        "to_id": "item-024",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
                         "from_id": "room-l",
                         "to_id": "item-024",
                         "type": "relation",
@@ -15548,14 +17674,56 @@
                         ]
                     },
                     {
-                        "from_id": "room-d",
+                        "from_id": "room-b",
+                        "to_id": "item-014",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "u3v8QyVGFu",
                         "to_id": "item-025",
                         "type": "relation",
                         "direction": "right"
                     },
                     {
-                        "from_id": "room-d",
+                        "from_id": "u3v8QyVGFu",
                         "to_id": "item-012",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "u3v8QyVGFu",
+                        "to_id": "item-021",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "u3v8QyVGFu",
+                        "to_id": "item-024",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "sV6CliJo8W",
+                        "to_id": "item-013",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "sV6CliJo8W",
+                        "to_id": "item-015",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "sV6CliJo8W",
+                        "to_id": "6sKv8PNkx0",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "u3v8QyVGFu",
+                        "to_id": "6sKv8PNkx0",
                         "type": "relation",
                         "direction": "right"
                     }
@@ -15563,11 +17731,11 @@
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-11T00:37:21.512883Z",
-                "updated_at": "2026-12-11T17:46:54.622801Z",
+                "updated_at": "2026-12-27T20:18:25.598315Z",
                 "draft_created_at": null,
-                "lead_time": 178.617,
+                "lead_time": 439.666,
                 "prediction": {},
-                "result_count": 36,
+                "result_count": 38,
                 "unique_id": "84fa2b00-610f-40e8-8674-68f161cc596a",
                 "import_id": null,
                 "last_action": null,
@@ -15588,7 +17756,7 @@
         },
         "meta": {},
         "created_at": "2026-12-11T00:37:21.490689Z",
-        "updated_at": "2026-12-11T17:46:54.781637Z",
+        "updated_at": "2026-12-27T20:18:25.844354Z",
         "allow_skip": true,
         "inner_id": 10,
         "total_annotations": 1,
@@ -33375,7 +35543,7 @@
                 "id": 143,
                 "user": "castellanomichele130@gmail.com",
                 "created_username": "castellanomichele130@gmail.com, 1",
-                "created_ago": "1 week, 1 day",
+                "created_ago": "2 weeks, 1 day",
                 "result": [
                     {
                         "original_width": 832,
@@ -41827,7 +43995,7 @@
                 "id": 181,
                 "user": "castellanomichele130@gmail.com",
                 "created_username": "castellanomichele130@gmail.com, 1",
-                "created_ago": "1 day, 23 hours",
+                "created_ago": "1 week, 1 day",
                 "result": [
                     {
                         "original_width": 2479,
@@ -90525,18 +92693,15 @@
                         "from_id": "r0007",
                         "to_id": "r0072",
                         "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "contains"
-                        ]
+                        "direction": "right"
                     }
                 ],
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.503106Z",
-                "updated_at": "2026-12-20T21:14:21.420175Z",
+                "updated_at": "2026-12-20T21:16:32.475261Z",
                 "draft_created_at": null,
-                "lead_time": 831.384,
+                "lead_time": 843.597,
                 "prediction": {},
                 "result_count": 135,
                 "unique_id": "e01f095f-16d7-440f-bbed-6fbc8dd7e1fb",
@@ -90559,7 +92724,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.446409Z",
-        "updated_at": "2026-12-20T21:14:21.583153Z",
+        "updated_at": "2026-12-20T21:16:32.623256Z",
         "allow_skip": true,
         "inner_id": 56,
         "total_annotations": 1,

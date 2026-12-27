@@ -126,7 +126,7 @@ def validate(rows, classes):
     return nodes, edges, duplicates, errors
 
 
-def write_graphml(path, nodes, edges):
+def write_graphml(path, nodes, edges, overwrite=False):
     root = ET.Element("graphml", {
         "xmlns": GRAPHML,
         "xmlns:xsi": XSI,
@@ -156,7 +156,7 @@ def write_graphml(path, nodes, edges):
         element = ET.SubElement(graph, "edge", source=source, target=target)
         ET.SubElement(element, "data", key="edge_label").text = label
     ET.indent(root)
-    with path.open("xb") as stream:
+    with path.open("wb" if overwrite else "xb") as stream:
         ET.ElementTree(root).write(stream, encoding="utf-8", xml_declaration=True)
 
 
@@ -173,6 +173,7 @@ def main():
     parser = argparse.ArgumentParser(description="Validate Label Studio JSON and export GraphML.")
     parser.add_argument("input", type=Path, help="Label Studio JSON export")
     parser.add_argument("output", type=Path, help="directory for GraphML files")
+    parser.add_argument("--overwrite", action="store_true", help="overwrite existing GraphML files")
     args = parser.parse_args()
     try:
         classes = {
@@ -219,12 +220,13 @@ def main():
         parser.exit(1, "\n".join(errors + [f"{len(errors)} blocking error(s). No GraphML written."]) + "\n")
 
     try:
-        for path, _, _ in validated:
-            if path.exists() or path.is_symlink():
-                raise FileExistsError(f"refusing to overwrite {path}")
+        if not args.overwrite:
+            for path, _, _ in validated:
+                if path.exists() or path.is_symlink():
+                    raise FileExistsError(f"refusing to overwrite {path}")
         args.output.mkdir(parents=True, exist_ok=True)
         for path, nodes, edges in validated:
-            write_graphml(path, nodes, edges)
+            write_graphml(path, nodes, edges, overwrite=args.overwrite)
     except OSError as exc:
         parser.exit(1, f"Error exporting GraphML: {exc}\n")
     print(f"{len(validated)} GraphML files from {len(tasks)} images; {duplicates} duplicate edge(s) ignored.")

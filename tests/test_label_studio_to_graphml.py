@@ -31,11 +31,12 @@ def task(task_id, rows):
 
 
 class ConversionTest(unittest.TestCase):
-    def convert(self, tasks, directory):
+    def convert(self, tasks, directory, *options):
         source, output = directory / "input.json", directory / "graphs"
         source.write_text(json.dumps(tasks), encoding="utf-8")
         result = subprocess.run(
-            [sys.executable, str(SCRIPT), str(source), str(output)], capture_output=True, text=True,
+            [sys.executable, str(SCRIPT), *options, str(source), str(output)],
+            capture_output=True, text=True,
         )
         return result, output
 
@@ -64,6 +65,24 @@ class ConversionTest(unittest.TestCase):
             self.assertEqual([float(values[k]) for k in ("xmin", "ymin", "xmax", "ymax")],
                              [20, 80, 80, 240])
             self.assertEqual(json.loads(values["meta.text"]), ["11.60"])
+
+    def test_overwrite_flag_replaces_existing_graphml(self):
+        tasks = [task(1, [box("r", "room", "Bedroom"), box("i", "item", "Bed"), edge("r", "i")])]
+        with tempfile.TemporaryDirectory() as directory:
+            result, output = self.convert(tasks, Path(directory))
+            self.assertEqual(result.returncode, 0, result.stderr)
+
+            existing = output / "1.graphml"
+            existing.write_text("stale output", encoding="utf-8")
+            result, _ = self.convert(tasks, Path(directory))
+            self.assertEqual(result.returncode, 1)
+            self.assertIn("refusing to overwrite", result.stderr)
+            self.assertEqual(existing.read_text(encoding="utf-8"), "stale output")
+
+            result, _ = self.convert(tasks, Path(directory), "--overwrite")
+            self.assertEqual(result.returncode, 0, result.stderr)
+            graph, = ET.parse(existing).findall("g:graph", NS)
+            self.assertEqual({n.get("id") for n in graph.findall("g:node", NS)}, {"r", "i"})
 
     def test_any_blocking_error_prevents_all_writes(self):
         valid = task(1, [box("r", "room", "Bedroom"), box("i", "item", "Bed"), edge("r", "i")])
