@@ -9,6 +9,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .venv/
+.env
 .cuda-12.9/
 .cuda-tools/
 
