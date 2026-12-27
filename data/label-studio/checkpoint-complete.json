@@ -6006,7 +6006,7 @@
                 "id": 217,
                 "user": "castellanomichele130@gmail.com",
                 "created_username": "castellanomichele130@gmail.com, 1",
-                "created_ago": "6 days, 3 hours",
+                "created_ago": "6 days, 6 hours",
                 "result": [
                     {
                         "original_width": 1943,
@@ -17961,10 +17961,10 @@
                         "original_height": 1003,
                         "image_rotation": 0,
                         "value": {
-                            "x": 52.33366435000079,
-                            "y": 12.562313060000053,
-                            "width": 26.31578947000031,
-                            "height": 13.212560992124873,
+                            "x": 52.33366434999909,
+                            "y": 12.562313059999704,
+                            "width": 18.56113781137299,
+                            "height": 13.212560992124475,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "Room"
@@ -19291,9 +19291,9 @@
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-11T00:37:21.512883Z",
-                "updated_at": "2026-12-11T17:57:42.441473Z",
+                "updated_at": "2026-12-27T20:25:28.730217Z",
                 "draft_created_at": null,
-                "lead_time": 644.816,
+                "lead_time": 690.626,
                 "prediction": {},
                 "result_count": 53,
                 "unique_id": "774cc750-f2cb-42e9-b4fe-a789b33e4e44",
@@ -19316,7 +19316,7 @@
         },
         "meta": {},
         "created_at": "2026-12-11T00:37:21.496058Z",
-        "updated_at": "2026-12-11T17:57:42.626607Z",
+        "updated_at": "2026-12-27T20:25:28.966378Z",
         "allow_skip": true,
         "inner_id": 11,
         "total_annotations": 1,
@@ -35543,7 +35543,7 @@
                 "id": 143,
                 "user": "castellanomichele130@gmail.com",
                 "created_username": "castellanomichele130@gmail.com, 1",
-                "created_ago": "2 weeks, 1 day",
+                "created_ago": "2 weeks, 2 days",
                 "result": [
                     {
                         "original_width": 832,
@@ -43995,7 +43995,7 @@
                 "id": 181,
                 "user": "castellanomichele130@gmail.com",
                 "created_username": "castellanomichele130@gmail.com, 1",
-                "created_ago": "1 week, 1 day",
+                "created_ago": "1 week, 2 days",
                 "result": [
                     {
                         "original_width": 2479,
@@ -145340,10 +145340,10 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 39.6484375,
-                            "y": 56.78119349005425,
-                            "width": 13.28125,
-                            "height": 11.39240506329114,
+                            "x": 39.85110040534203,
+                            "y": 56.50896061530868,
+                            "width": 13.281250000000178,
+                            "height": 9.673674115166166,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "HallWay"
@@ -145360,8 +145360,8 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 44.62890625,
-                            "y": 63.11030741410488,
+                            "x": 44.769726714118164,
+                            "y": 63.218362963748596,
                             "width": 33.49609375,
                             "height": 21.699819168173597,
                             "rotation": 0,
@@ -145380,36 +145380,16 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 56.93359375,
-                            "y": 38.87884267631103,
-                            "width": 10.546875,
-                            "height": 23.688969258589513,
+                            "x": 56.93359375000031,
+                            "y": 38.87884267631101,
+                            "width": 10.477660667797792,
+                            "height": 23.688969258589566,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "Kitchen"
                             ]
                         },
                         "id": "6000-0002-006",
-                        "from_name": "room",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 1024,
-                        "original_height": 553,
-                        "image_rotation": 0,
-                        "value": {
-                            "x": 67.48046875,
-                            "y": 43.76130198915009,
-                            "width": 10.64453125,
-                            "height": 19.349005424954793,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "DiningRoom"
-                            ]
-                        },
-                        "id": "6000-0002-007",
                         "from_name": "room",
                         "to_name": "image",
                         "type": "rectanglelabels",
@@ -145580,10 +145560,10 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 45.41015625,
-                            "y": 66.90777576853526,
-                            "width": 3.90625,
-                            "height": 2.1699819168173597,
+                            "x": 45.089208052498755,
+                            "y": 62.9637482065401,
+                            "width": 7.932691023197933,
+                            "height": 2.169981916817358,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -145600,56 +145580,16 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 65.33203125,
-                            "y": 61.301989150090414,
-                            "width": 4.00390625,
-                            "height": 2.5316455696202533,
+                            "x": 60.64248330283576,
+                            "y": 61.30198915008987,
+                            "width": 6.702815282963232,
+                            "height": 2.531645569620238,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
                             ]
                         },
                         "id": "6000-0002-017",
-                        "from_name": "item",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 1024,
-                        "original_height": 553,
-                        "image_rotation": 0,
-                        "value": {
-                            "x": 70.80078125,
-                            "y": 61.66365280289331,
-                            "width": 4.6875,
-                            "height": 2.5316455696202533,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "OpenSpace"
-                            ]
-                        },
-                        "id": "6000-0002-018",
-                        "from_name": "item",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 1024,
-                        "original_height": 553,
-                        "image_rotation": 0,
-                        "value": {
-                            "x": 67.08984375,
-                            "y": 49.36708860759494,
-                            "width": 1.171875,
-                            "height": 7.956600361663653,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "OpenSpace"
-                            ]
-                        },
-                        "id": "6000-0002-019",
                         "from_name": "item",
                         "to_name": "image",
                         "type": "rectanglelabels",
@@ -145880,10 +145820,10 @@
                         "original_height": 553,
                         "image_rotation": 0,
                         "value": {
-                            "x": 67.48046875,
-                            "y": 46.292947558770344,
+                            "x": 67.39597239059164,
+                            "y": 46.058252426670435,
                             "width": 7.71484375,
-                            "height": 14.64737793851718,
+                            "height": 14.647377938517177,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "TableWithChairs"
@@ -145996,6 +145936,66 @@
                         "origin": "manual"
                     },
                     {
+                        "original_width": 1024,
+                        "original_height": 553,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 67.45350704041087,
+                            "y": 38.690214625589896,
+                            "width": 10.564487332235812,
+                            "height": 22.724801314203134,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "DiningRoom"
+                            ]
+                        },
+                        "id": "FhEi9DW5QR",
+                        "from_name": "room",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1024,
+                        "original_height": 553,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 67.53293927599154,
+                            "y": 61.120843754495766,
+                            "width": 10.286474507703034,
+                            "height": 1.6914900654584812,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "17ZAfw8ORg",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
+                        "original_width": 1024,
+                        "original_height": 553,
+                        "image_rotation": 0,
+                        "value": {
+                            "x": 66.9769136269265,
+                            "y": 43.985313960938115,
+                            "width": 0.8737545913879075,
+                            "height": 16.84135760826053,
+                            "rotation": 0,
+                            "rectanglelabels": [
+                                "OpenSpace"
+                            ]
+                        },
+                        "id": "oJrtfABoOA",
+                        "from_name": "item",
+                        "to_name": "image",
+                        "type": "rectanglelabels",
+                        "origin": "manual"
+                    },
+                    {
                         "from_id": "6000-0002-001",
                         "to_id": "6000-0002-008",
                         "type": "relation",
@@ -146077,15 +146077,6 @@
                         ]
                     },
                     {
-                        "from_id": "6000-0002-007",
-                        "to_id": "6000-0002-014",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
                         "from_id": "6000-0002-001",
                         "to_id": "6000-0002-015",
                         "type": "relation",
@@ -146124,42 +146115,6 @@
                     {
                         "from_id": "6000-0002-005",
                         "to_id": "6000-0002-017",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "6000-0002-007",
-                        "to_id": "6000-0002-018",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "6000-0002-005",
-                        "to_id": "6000-0002-018",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "6000-0002-006",
-                        "to_id": "6000-0002-019",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "6000-0002-007",
-                        "to_id": "6000-0002-019",
                         "type": "relation",
                         "direction": "right",
                         "labels": [
@@ -146266,15 +146221,6 @@
                         ]
                     },
                     {
-                        "from_id": "6000-0002-007",
-                        "to_id": "6000-0002-031",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "contains"
-                        ]
-                    },
-                    {
                         "from_id": "6000-0002-005",
                         "to_id": "6000-0002-032",
                         "type": "relation",
@@ -146318,23 +146264,59 @@
                         "labels": [
                             "contains"
                         ]
+                    },
+                    {
+                        "from_id": "FhEi9DW5QR",
+                        "to_id": "17ZAfw8ORg",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "6000-0002-005",
+                        "to_id": "17ZAfw8ORg",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "FhEi9DW5QR",
+                        "to_id": "6000-0002-014",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "FhEi9DW5QR",
+                        "to_id": "6000-0002-031",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "6000-0002-006",
+                        "to_id": "oJrtfABoOA",
+                        "type": "relation",
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "FhEi9DW5QR",
+                        "to_id": "oJrtfABoOA",
+                        "type": "relation",
+                        "direction": "right"
                     }
                 ],
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.528557Z",
-                "updated_at": "2026-12-19T10:03:33.528557Z",
+                "updated_at": "2026-12-27T20:37:24.701592Z",
                 "draft_created_at": null,
-                "lead_time": null,
+                "lead_time": 430.879,
                 "prediction": {},
-                "result_count": 0,
+                "result_count": 37,
                 "unique_id": "e9874862-16f2-430a-98af-6d832b60e03f",
                 "import_id": null,
                 "last_action": null,
                 "bulk_created": false,
                 "task": 324,
                 "project": 12,
-                "updated_by": null,
+                "updated_by": 1,
                 "parent_prediction": null,
                 "parent_annotation": null,
                 "last_created_by": null
@@ -146348,7 +146330,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.454982Z",
-        "updated_at": "2026-12-19T10:03:33.454982Z",
+        "updated_at": "2026-12-27T20:37:24.919185Z",
         "allow_skip": true,
         "inner_id": 82,
         "total_annotations": 1,
@@ -146358,7 +146340,7 @@
         "unresolved_comment_count": 0,
         "last_comment_updated_at": null,
         "project": 12,
-        "updated_by": null,
+        "updated_by": 1,
         "comment_authors": []
     },
     {
@@ -157464,7 +157446,7 @@
                         "value": {
                             "x": 48.5207100591716,
                             "y": 15.265486725663717,
-                            "width": 25.0,
+                            "width": 25,
                             "height": 22.56637168141593,
                             "rotation": 0,
                             "rectanglelabels": [
@@ -157502,8 +157484,8 @@
                         "original_height": 452,
                         "image_rotation": 0,
                         "value": {
-                            "x": 80.1775147928994,
-                            "y": 46.68141592920354,
+                            "x": 80.11591801764405,
+                            "y": 45.02320893516127,
                             "width": 15.532544378698224,
                             "height": 16.5929203539823,
                             "rotation": 0,
@@ -157882,10 +157864,10 @@
                         "original_height": 452,
                         "image_rotation": 0,
                         "value": {
-                            "x": 86.98224852071006,
-                            "y": 46.23893805309734,
+                            "x": 87.04384529596541,
+                            "y": 46.33106066387747,
                             "width": 9.023668639053254,
-                            "height": 11.725663716814159,
+                            "height": 11.72566371681416,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "Doors"
@@ -157922,10 +157904,10 @@
                         "original_height": 452,
                         "image_rotation": 0,
                         "value": {
-                            "x": 76.92307692307692,
-                            "y": 50.88495575221239,
-                            "width": 5.9171597633136095,
-                            "height": 9.070796460176991,
+                            "x": 78.95577050650323,
+                            "y": 47.2921739317869,
+                            "width": 2.2829500232478517,
+                            "height": 14.59815310698452,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -157942,10 +157924,10 @@
                         "original_height": 452,
                         "image_rotation": 0,
                         "value": {
-                            "x": 82.98816568047337,
-                            "y": 44.02654867256637,
-                            "width": 3.8461538461538463,
-                            "height": 5.088495575221239,
+                            "x": 80.46269789500353,
+                            "y": 44.4871617264669,
+                            "width": 6.371621631623152,
+                            "height": 3.1539207488385914,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -157962,10 +157944,10 @@
                         "original_height": 452,
                         "image_rotation": 0,
                         "value": {
-                            "x": 86.98224852071006,
-                            "y": 61.06194690265487,
-                            "width": 6.21301775147929,
-                            "height": 4.20353982300885,
+                            "x": 81.746522624005,
+                            "y": 61.891050399675706,
+                            "width": 11.448743648183903,
+                            "height": 2.913823272086994,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -158291,18 +158273,18 @@
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.535117Z",
-                "updated_at": "2026-12-19T10:03:33.535117Z",
+                "updated_at": "2026-12-27T20:43:17.878007Z",
                 "draft_created_at": null,
-                "lead_time": null,
+                "lead_time": 78.335,
                 "prediction": {},
-                "result_count": 0,
+                "result_count": 30,
                 "unique_id": "1dbd6812-fad3-447a-b096-378bb7984aac",
                 "import_id": null,
                 "last_action": null,
                 "bulk_created": false,
                 "task": 333,
                 "project": 12,
-                "updated_by": null,
+                "updated_by": 1,
                 "parent_prediction": null,
                 "parent_annotation": null,
                 "last_created_by": null
@@ -158316,7 +158298,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.454982Z",
-        "updated_at": "2026-12-19T10:03:33.454982Z",
+        "updated_at": "2026-12-27T20:43:18.119945Z",
         "allow_skip": true,
         "inner_id": 91,
         "total_annotations": 1,
@@ -158326,7 +158308,7 @@
         "unresolved_comment_count": 0,
         "last_comment_updated_at": null,
         "project": 12,
-        "updated_by": null,
+        "updated_by": 1,
         "comment_authors": []
     },
     {
@@ -158361,8 +158343,8 @@
                         "original_height": 432,
                         "image_rotation": 0,
                         "value": {
-                            "x": 19.922630560928432,
-                            "y": 46.06481481481482,
+                            "x": 19.612386770591954,
+                            "y": 46.55986431976532,
                             "width": 36.94390715667311,
                             "height": 34.02777777777778,
                             "rotation": 0,
@@ -158401,8 +158383,8 @@
                         "original_height": 432,
                         "image_rotation": 0,
                         "value": {
-                            "x": 56.866537717601545,
-                            "y": 45.138888888888886,
+                            "x": 58.38593862333477,
+                            "y": 45.70714944555324,
                             "width": 29.98065764023211,
                             "height": 35.18518518518518,
                             "rotation": 0,
@@ -158411,26 +158393,6 @@
                             ]
                         },
                         "id": "12r004",
-                        "from_name": "room",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 517,
-                        "original_height": 432,
-                        "image_rotation": 0,
-                        "value": {
-                            "x": 67.50483558994198,
-                            "y": 43.28703703703704,
-                            "width": 21.8568665377176,
-                            "height": 25.694444444444443,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "HallWay"
-                            ]
-                        },
-                        "id": "12r005",
                         "from_name": "room",
                         "to_name": "image",
                         "type": "rectanglelabels",
@@ -158941,36 +158903,16 @@
                         "original_height": 432,
                         "image_rotation": 0,
                         "value": {
-                            "x": 54.54545454545455,
-                            "y": 59.02777777777778,
-                            "width": 4.6421663442940035,
-                            "height": 8.101851851851851,
+                            "x": 55.49512015659174,
+                            "y": 54.76582360279466,
+                            "width": 2.4262799183067227,
+                            "height": 14.258007882382751,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
                             ]
                         },
                         "id": "12i031",
-                        "from_name": "item",
-                        "to_name": "image",
-                        "type": "rectanglelabels",
-                        "origin": "manual"
-                    },
-                    {
-                        "original_width": 517,
-                        "original_height": 432,
-                        "image_rotation": 0,
-                        "value": {
-                            "x": 64.79690522243713,
-                            "y": 63.19444444444444,
-                            "width": 5.996131528046422,
-                            "height": 6.481481481481482,
-                            "rotation": 0,
-                            "rectanglelabels": [
-                                "OpenSpace"
-                            ]
-                        },
-                        "id": "12i032",
                         "from_name": "item",
                         "to_name": "image",
                         "type": "rectanglelabels",
@@ -159166,35 +159108,8 @@
                         ]
                     },
                     {
-                        "from_id": "12r005",
-                        "to_id": "12i027",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "contains"
-                        ]
-                    },
-                    {
                         "from_id": "12r003",
                         "to_id": "12i028",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "12r005",
-                        "to_id": "12i028",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
-                    },
-                    {
-                        "from_id": "12r005",
-                        "to_id": "12i029",
                         "type": "relation",
                         "direction": "right",
                         "labels": [
@@ -159238,39 +159153,39 @@
                         ]
                     },
                     {
-                        "from_id": "12r005",
-                        "to_id": "12i032",
+                        "from_id": "12r004",
+                        "to_id": "12i029",
                         "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
+                        "direction": "right"
                     },
                     {
                         "from_id": "12r004",
-                        "to_id": "12i032",
+                        "to_id": "12i028",
                         "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "connected_to"
-                        ]
+                        "direction": "right"
+                    },
+                    {
+                        "from_id": "12r004",
+                        "to_id": "12i027",
+                        "type": "relation",
+                        "direction": "right"
                     }
                 ],
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.535117Z",
-                "updated_at": "2026-12-19T10:03:33.535117Z",
+                "updated_at": "2026-12-27T21:07:09.514161Z",
                 "draft_created_at": null,
-                "lead_time": null,
+                "lead_time": 81.994,
                 "prediction": {},
-                "result_count": 0,
+                "result_count": 31,
                 "unique_id": "5b94acbd-0829-46b8-a285-06b09d660133",
                 "import_id": null,
                 "last_action": null,
                 "bulk_created": false,
                 "task": 334,
                 "project": 12,
-                "updated_by": null,
+                "updated_by": 1,
                 "parent_prediction": null,
                 "parent_annotation": null,
                 "last_created_by": null
@@ -159284,7 +159199,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.454982Z",
-        "updated_at": "2026-12-19T10:03:33.454982Z",
+        "updated_at": "2026-12-27T21:07:09.747014Z",
         "allow_skip": true,
         "inner_id": 92,
         "total_annotations": 1,
@@ -159294,7 +159209,7 @@
         "unresolved_comment_count": 0,
         "last_comment_updated_at": null,
         "project": 12,
-        "updated_by": null,
+        "updated_by": 1,
         "comment_authors": []
     },
     {
@@ -177220,10 +177135,10 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 40.26548672566372,
+                            "x": 40.26548672566378,
                             "y": 18.24175824175824,
-                            "width": 15.865992414664982,
-                            "height": 37.91208791208791,
+                            "width": 22.816677357160646,
+                            "height": 37.9120879120879,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "LivingRoom"
@@ -177240,10 +177155,10 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 24.968394437420987,
-                            "y": 48.13186813186813,
-                            "width": 14.917825537294563,
-                            "height": 18.021978021978022,
+                            "x": 19.88663167124531,
+                            "y": 40.23559060288748,
+                            "width": 19.999588303470194,
+                            "height": 25.91825555095861,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "HallWay"
@@ -177260,8 +177175,8 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 55.94184576485461,
-                            "y": 47.032967032967036,
+                            "x": 56.21542883639577,
+                            "y": 46.927275111311815,
                             "width": 11.946902654867257,
                             "height": 9.12087912087912,
                             "rotation": 0,
@@ -177300,8 +177215,8 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 40.32869785082175,
-                            "y": 56.15384615384615,
+                            "x": 40.29829973176163,
+                            "y": 56.312384036328986,
                             "width": 10.745891276864729,
                             "height": 31.0989010989011,
                             "rotation": 0,
@@ -177980,10 +177895,10 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 44.24778761061947,
-                            "y": 54.83516483516483,
-                            "width": 5.120101137800253,
-                            "height": 2.3076923076923075,
+                            "x": 40.964790752125715,
+                            "y": 54.83516483516474,
+                            "width": 9.771013353999757,
+                            "height": 2.307692307692306,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -178000,10 +177915,10 @@
                         "original_height": 910,
                         "image_rotation": 0,
                         "value": {
-                            "x": 54.740834386852086,
-                            "y": 50.65934065934066,
-                            "width": 1.706700379266751,
-                            "height": 2.967032967032967,
+                            "x": 55.47038924429517,
+                            "y": 47.69996685299468,
+                            "width": 1.2203304743046846,
+                            "height": 7.881707324000359,
                             "rotation": 0,
                             "rectanglelabels": [
                                 "OpenSpace"
@@ -178018,15 +177933,6 @@
                     {
                         "from_id": "26r003",
                         "to_id": "26i012",
-                        "type": "relation",
-                        "direction": "right",
-                        "labels": [
-                            "contains"
-                        ]
-                    },
-                    {
-                        "from_id": "26r004",
-                        "to_id": "26i013",
                         "type": "relation",
                         "direction": "right",
                         "labels": [
@@ -178374,23 +178280,29 @@
                         "labels": [
                             "connected_to"
                         ]
+                    },
+                    {
+                        "from_id": "26r002",
+                        "to_id": "26i013",
+                        "type": "relation",
+                        "direction": "right"
                     }
                 ],
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.571290Z",
-                "updated_at": "2026-12-19T10:03:33.571290Z",
+                "updated_at": "2026-12-27T21:12:56.603265Z",
                 "draft_created_at": null,
-                "lead_time": null,
+                "lead_time": 203.34900000000002,
                 "prediction": {},
-                "result_count": 0,
+                "result_count": 42,
                 "unique_id": "b302148f-936e-4f1a-b0b4-3397cde32067",
                 "import_id": null,
                 "last_action": null,
                 "bulk_created": false,
                 "task": 348,
                 "project": 12,
-                "updated_by": null,
+                "updated_by": 1,
                 "parent_prediction": null,
                 "parent_annotation": null,
                 "last_created_by": null
@@ -178404,7 +178316,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.471122Z",
-        "updated_at": "2026-12-19T10:03:33.471122Z",
+        "updated_at": "2026-12-27T21:12:56.865381Z",
         "allow_skip": true,
         "inner_id": 106,
         "total_annotations": 1,
@@ -178414,7 +178326,7 @@
         "unresolved_comment_count": 0,
         "last_comment_updated_at": null,
         "project": 12,
-        "updated_by": null,
+        "updated_by": 1,
         "comment_authors": []
     },
     {
@@ -194682,18 +194594,18 @@
                 "was_cancelled": false,
                 "ground_truth": true,
                 "created_at": "2026-12-19T10:03:33.581105Z",
-                "updated_at": "2026-12-19T10:03:33.581105Z",
+                "updated_at": "2026-12-27T21:03:16.115828Z",
                 "draft_created_at": null,
                 "lead_time": null,
                 "prediction": {},
-                "result_count": 0,
+                "result_count": 12,
                 "unique_id": "fc858bbe-f22f-4c0a-a9f7-0248691ad43b",
                 "import_id": null,
                 "last_action": null,
                 "bulk_created": false,
                 "task": 362,
                 "project": 12,
-                "updated_by": null,
+                "updated_by": 1,
                 "parent_prediction": null,
                 "parent_annotation": null,
                 "last_created_by": null
@@ -194707,7 +194619,7 @@
         },
         "meta": {},
         "created_at": "2026-12-19T10:03:33.476979Z",
-        "updated_at": "2026-12-19T10:03:33.476979Z",
+        "updated_at": "2026-12-27T21:03:16.258757Z",
         "allow_skip": true,
         "inner_id": 120,
         "total_annotations": 1,
@@ -194717,7 +194629,7 @@
         "unresolved_comment_count": 0,
         "last_comment_updated_at": null,
         "project": 12,
-        "updated_by": null,
+        "updated_by": 1,
         "comment_authors": []
     }
 ]

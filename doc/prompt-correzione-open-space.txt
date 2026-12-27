@@ -1,0 +1,64 @@
+In AEC-bench\data\label-studio\checkpoint-complete.json, correggi i riquadri
+etichettati OpenSpace. Seleziona i task in base al
+nome del file in data.image, non alla posizione nell'array. Segui le regole
+in AEC-bench\doc\regole-annotazione.txt.
+
+Salva tutti i file generati, inclusi export, patch e file di supporto,
+in AEC-bench\data\label-studio\tmp. Crea la cartella se manca. Per ogni
+esecuzione genera un <hash> calcolando lo SHA-256 di un UUID casuale;
+usa lo stesso suffisso -<hash> prima dell'estensione in tutti i nomi.
+Non sovrascrivere file esistenti: in caso di collisione genera un nuovo hash.
+
+Per ogni OpenSpace, usa le relazioni connected_to per individuare i due
+ambienti collegati. Esamina i loro riquadri e, se necessario, l'immagine
+originale in AEC-bench\data\all-images per identificare il tratto di
+confine effettivamente condiviso.
+
+- Confine orizzontale: centra il riquadro sul confine, imposta l'altezza
+  a 18 px e la larghezza pari alla lunghezza del tratto condiviso.
+- Confine verticale: centra il riquadro sul confine, imposta la larghezza
+  a 18 px e l'altezza pari alla lunghezza del tratto condiviso.
+- Confine obliquo: disegna il riquadro in modo che copra tutto il confine,
+  senza imporre lo spessore di 18 px.
+- Se le relazioni o la planimetria non permettono di individuare con
+  certezza i due ambienti e il loro confine, lascia il riquadro invariato
+  e segnala il caso. Non assegnare ambienti in base alla sola vicinanza.
+
+Calcola la geometria in pixel usando original_width e original_height.
+Nel JSON salva x e width come percentuali della larghezza, y e height
+come percentuali dell'altezza. Non scrivere 18 direttamente in width
+o height: quei campi sono percentuali, non pixel.
+
+Nei task selezionati, modifica solo la geometria dei riquadri OpenSpace.
+Mantieni invariati gli ID, le etichette, le relazioni, gli altri riquadri
+e la struttura dei task. Lascia invariati tutti i task fuori intervallo.
+Salva l'export completo in
+AEC-bench\data\label-studio\tmp\checkpoint-complete-openspace-corrected-<hash>.json
+senza sovrascrivere l'export originale.
+
+Verifica che il JSON sia valido, che i riquadri modificati rientrino
+nell'immagine, che quelli su confini orizzontali o verticali abbiano
+uno spessore di 18 px e che nessuna relazione sia cambiata. Confronta
+l'output con l'originale per verificare che tutti i task fuori intervallo
+siano rimasti invariati. Per i soli task selezionati, riporta quanti
+OpenSpace sono stati corretti, quanti erano già conformi e quali sono
+rimasti invariati per dubbi, indicando ID del task, ID del riquadro e motivo.
+
+Dopo la verifica, crea
+AEC-bench\data\label-studio\tmp\checkpoint-openspace-patch-<hash>.json
+come export separato contenente soltanto i task effettivamente modificati.
+Per ciascun task includi solo le annotazioni
+modificate, mantenendo i dati e gli ID originali e il result completo di
+ciascuna annotazione: lo script sostituisce l'intero result.
+
+Esegui la patch su Label Studio dalla radice di AEC-bench, sostituendo
+<hash> con l'hash effettivo dell'esecuzione:
+python .\experiments\patch_label_studio.py .\data\label-studio\tmp\checkpoint-openspace-patch-<hash>.json
+
+Non passare allo script l'export completo e non eseguire la patch se non
+ci sono modifiche. Gli hash separano i file locali, ma non proteggono le
+annotazioni sul server: coordina gli agenti affinché non applichino patch
+in parallelo agli stessi task. Riporta i percorsi dei file generati,
+le annotazioni aggiornate e gli eventuali errori:
+una patch già applicata non viene annullata se un aggiornamento successivo
+fallisce.

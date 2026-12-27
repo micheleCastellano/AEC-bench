@@ -34,6 +34,11 @@ REGOLE DI ANNOTAZIONE DELLE PLANIMETRIE PER LABEL STUDIO
    - Usa Doors per le porte riconoscibili, comprese quelle scorrevoli quando
      il simbolo è sufficientemente chiaro; usa Window per le finestre.
      Usa OpenSpace per un passaggio senza porta, non per l'intera zona aperta.
+     Se il confine è orizzontale o verticale, il riquadro OpenSpace deve avere
+     uno spessore di 18 px nell'immagine originale e una lunghezza pari al
+     tratto di confine condiviso dai riquadri delle due stanze.
+     Se il confine è obliquo, disegna il riquadro in modo da coprirlo per
+     intero, senza applicare il vincolo dei 18 px.
    - Usa UnknownItem se il simbolo si distingue come oggetto ma non puoi
      assegnargli con sicurezza un'etichetta più specifica. Non duplicare
      sotto UnknownItem un oggetto già identificato. Se non è chiaro nemmeno
@@ -54,7 +59,8 @@ REGOLE DI ANNOTAZIONE DELLE PLANIMETRIE PER LABEL STUDIO
 
 5. Esportazione e verifica
    - Salva un file <nome-planimetria>-label-studio.json nella cartella
-     annotations, con un array di un solo task e una sola annotazione.
+     data\annotations (dalla radice di AEC-bench), con un array di un solo
+     task e una sola annotazione.
      In annotations[0].result inserisci i riquadri e le relazioni.
    - Riprendi il formato data.image dall'export manuale, sostituendo il nome
      dell'immagine, ad es. "/data/local-files/?d=all-images%5C2000-0001.png".
