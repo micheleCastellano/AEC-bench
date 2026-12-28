@@ -1,0 +1,50 @@
+In AEC-bench, confronta Relationformer, YOLO11s e YOLO11s + OCR con
+regola B sullo stesso split di test by-verification. Salva il report in
+doc/report-confronto-relationformer-yolo-ocr-split-allineato.md.
+
+Usa:
+- Relationformer: nuova run `aecbench-yolo-by-verification`, checkpoint
+  `best.pt` e dataset `data/aec_graphs_yolo_by_verification`.
+- YOLO e YOLO + OCR B: metriche e audit da `test-ocr-b` della run YOLO
+  `20261228-100044-403`, sotto `output/yolo-rooms/by-verification/`.
+- Manifest di riferimento: `data/splits.json` nella stessa run YOLO.
+
+1. Prima di confrontare i numeri, verifica che il training sia terminato,
+   che il checkpoint appartenga alla nuova run e che gli identificativi
+   originali coincidano esattamente per train, validation e test
+   (84/18/18). Controlla che le annotazioni degli 11 tipi di ambiente
+   coincidano per classi e riquadri, salvo arrotondamenti. Se il nuovo
+   checkpoint non è pronto o gli split non coincidono, segnalalo:
+   non usare il vecchio checkpoint come sostituto.
+2. Se manca la valutazione test della nuova run, eseguila con
+   `methods.relationformer.evaluate`, specificando il nuovo checkpoint,
+   `--data-root data/aec_graphs_yolo_by_verification` e `--split test`.
+   Salva gli artefatti in un output separato. Non riaddestrare né
+   modificare dizionario, soglie o regola OCR.
+3. Per il confronto principale, valuta solo gli ambienti, sulle stesse
+   immagini e con lo stesso valutatore. Riporta AP50 senza classe,
+   mAP50 e AP50 per classe con il numero di istanze annotate. Se le
+   annotazioni esportate differiscono oltre gli arrotondamenti,
+   verifica il motivo e usa un unico riferimento esplicito per tutti.
+4. Separa localizzazione e classificazione: a confidenza ≥ 0,25 e
+   IoU ≥ 0,50, abbina i box senza vincoli di classe, in ordine di
+   confidenza. Filtra prima ai soli ambienti anche per Relationformer.
+   Riporta ambienti annotati, abbinati, classificati correttamente e
+   predizioni senza abbinamento. Non confondere questi conteggi con
+   l’AP, né assumere che le confidenze dei modelli siano calibrate allo
+   stesso modo.
+5. Isola il contributo di OCR B confrontandola con YOLO sugli stessi
+   box: conta correzioni e regressioni e mostra esempi verificati
+   nell’audit e negli overlay, incluso il garage di `2000-0014.png`.
+   Riporta a parte le metriche di Relationformer sugli altri nodi e
+   sulle relazioni: le due run YOLO non producono un grafo completo.
+6. Concludi indicando quale metodo localizza meglio gli ambienti,
+   quale ne classifica meglio il tipo e quali errori rimangono.
+   Distingui guadagni sui box da guadagni sulle etichette. Segnala il
+   supporto ridotto delle classi rare e il fatto che il dizionario OCR
+   è stato informato dal test: lo split allineato rende il confronto
+   più equo, ma non rende l’OCR una valutazione su dati mai osservati.
+
+Nel report includi protocollo, tabelle, interpretazione e link a
+checkpoint, manifest, metriche, audit e overlay. Per ogni dato non
+verificabile, dichiara che cosa manca.

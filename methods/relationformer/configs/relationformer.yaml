@@ -5,7 +5,7 @@
 DATA:
   DIM: 2
   ROOT: ./data/aec_graphs           # output of aec2graph-preprocess (paths are relative to the repository root)
-  BATCH_SIZE: 4                     # per GPU, can be overwritten with -b (1024x1024 inputs: 4x the pixels of PID2Graph)
+  BATCH_SIZE: 1                     # per GPU, can be overwritten with -b (1024x1024 inputs: 4x the pixels of PID2Graph)
   NUM_WORKERS: 4
   SEED: 42
   TRAIN_SOURCES: []                 # restrict training to these sources, e.g. ['2000', '6000'] ([] = all)
@@ -61,7 +61,7 @@ TRAIN:
   WEIGHT_DECAY: 1e-4
   LR_DROP: 150                      # StepLR step (epochs), 3/4 of EPOCHS as 60/80 in the paper
   CLIP_MAX_NORM: 0.1
-  AMP: ''                           # '' (fp32) | bf16 | fp16
+  AMP: bf16                         # '' (fp32) | bf16 | fp16
   PRETRAIN: ''                      # checkpoint to fine-tune from (model weights only)
   SAVE_PATH: ./trained_weights/relationformer
   VAL_INTERVAL: 5

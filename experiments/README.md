@@ -106,3 +106,79 @@ powershell -ExecutionPolicy Bypass -File .\experiments\train_yolo_rooms.ps1 -Spl
 Ogni esecuzione usa una nuova cartella in `output\yolo-rooms\<split>`, con il
 checkpoint in `train\weights\best.pt` e, con `-Evaluate`, il report e gli
 overlay in `test`. Se CUDA esaurisce la memoria, riprovare con `-Batch 1`.
+
+### Training locale su Linux
+
+Dalla radice di AEC-bench, con la `.venv` del progetto gia configurata con
+PyTorch e torchvision CUDA:
+
+```sh
+bash experiments/train_yolo_rooms.sh
+```
+
+Lo script usa esclusivamente `AEC-bench/.venv`. Se necessario, installa
+Ultralytics in quell'ambiente e sostituisce OpenCV con la variante headless
+quando manca il supporto di sistema richiesto dalla build standard.
+
+Le opzioni corrispondono a quelle dello script PowerShell: `--split`,
+`--epochs`, `--batch`, `--imgsz`, `--workers`, `--device` e `--model`.
+`--evaluate` valuta il test dopo il training; per esempio:
+
+```sh
+bash experiments/train_yolo_rooms.sh --split current --evaluate
+```
+
+Usare `--help` per i valori predefiniti e i limiti degli argomenti.
+
+### Esperimento YOLO + OCR
+
+L'OCR è un post-processing locale: legge le immagini originali e usa il
+[dizionario in codice](yolo_rooms_ocr_dictionary.py) per proporre un tipo
+di ambiente. Una corrispondenza univoca e sufficientemente sicura prevale
+su YOLO; in caso di conflitto o testo non utilizzabile resta la classe YOLO.
+Riquadri e punteggi non cambiano; non serve riaddestrare il modello.
+
+Con la `.venv` già configurata per YOLO, dalla radice di AEC-bench:
+
+```bash
+uv pip install --python .venv/bin/python -r experiments/requirements-yolo-rooms-ocr.txt
+tessdata=.venv/share/aec-yolo-ocr/tessdata
+mkdir -p "$tessdata"
+for lang in eng fra fin; do
+  curl -fLsS "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/$lang.traineddata" \
+    -o "$tessdata/$lang.traineddata" || break
+done
+
+run=output/yolo-rooms/by-verification/20261228-100044-403
+OMP_THREAD_LIMIT=1 .venv/bin/python -m experiments.yolo_rooms_ocr \
+  --dataset "$run/data" --weights "$run/train/weights/best.pt" \
+  --images data/all-images --out "$run/test-ocr" --device 0
+```
+
+Usare una nuova directory `--out` a ogni esecuzione; `--tessdata` permette
+di indicare una directory diversa per i modelli linguistici. L'esperimento
+salva metriche affiancate, audit delle decisioni e overlay delle due varianti.
+Sul test la regola predefinita è **A**; `--association B` usa invece la
+confidenza YOLO come primo spareggio a parità di intersezione col testo.
+Il dizionario è informato dal test: il confronto è esplorativo.
+
+#### Confronto delle regole di associazione sulla validation
+
+Usare lo stesso setup OCR e lo stesso checkpoint, con un output separato:
+
+```bash
+run=output/yolo-rooms/by-verification/20261228-100044-403
+OMP_THREAD_LIMIT=1 .venv/bin/python -m experiments.yolo_rooms_ocr_validation \
+  --dataset "$run/data" --weights "$run/train/weights/best.pt" \
+  --images data/all-images --out "$run/val-ocr-association" --device 0
+```
+
+Lo script usa solo `val`, con una passata YOLO e OCR condivisa tra le varianti.
+Confronta YOLO senza OCR, **A** (intersezione col testo, poi area minore),
+**B** (stessa intersezione, ma confidenza YOLO come primo spareggio) e **C**
+(regola A, limitata ai candidati con confidenza YOLO almeno 0,25).
+La regola C non elimina le predizioni sotto soglia dalle metriche.
+`metrics.json` riporta mAP50 su tutte le predizioni e correzioni/regressioni
+sugli abbinamenti a confidenza almeno 0,25 e IoU almeno 0,50. `audit.json`
+documenta le assegnazioni per le scritte con alias e confidenza OCR
+sufficiente. Nessuna soglia viene ottimizzata sul test.

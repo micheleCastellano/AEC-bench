@@ -135,7 +135,7 @@ def read_ground_truth(path, size):
             'labels': rows[:, 0].astype(int) + 1, 'edges': []}
 
 
-def save_overlay(image_path, gt, pred, out):
+def save_overlay(image_path, gt, pred, out, title):
     image = load_rgb(image_path)
     keep = pred['scores'] >= OVERLAY_CONF
     visible = {key: pred[key][keep] for key in ('boxes', 'labels', 'scores')}
@@ -146,11 +146,11 @@ def save_overlay(image_path, gt, pred, out):
     panel.paste(right, (image.width, 24))
     draw = ImageDraw.Draw(panel)
     draw.text((6, 5), 'Ground truth', fill='black')
-    draw.text((image.width + 6, 5), f'YOLO (conf >= {OVERLAY_CONF})', fill='black')
+    draw.text((image.width + 6, 5), f'{title} (conf >= {OVERLAY_CONF})', fill='black')
     panel.save(out / image_path.name)
 
 
-def evaluate_predictions(dataset, out, manifest, predictions):
+def evaluate_predictions(dataset, out, manifest, predictions, *, overlay_title='YOLO'):
     pending = {sample['image']: sample for sample in manifest['samples']['test']}
     groups = ['all', 'verified', 'unverified'] if manifest['mode'] == 'by-verification' else ['all']
     evaluators = {group: GraphEvaluator(ROOM_LABELS, ROOM_LABELS, [], IOU) for group in groups}
@@ -165,7 +165,7 @@ def evaluate_predictions(dataset, out, manifest, predictions):
         evaluators['all'].add(pred, gt)
         if manifest['mode'] == 'by-verification':
             evaluators['verified' if sample['verified'] else 'unverified'].add(pred, gt)
-        save_overlay(dataset / 'images' / 'test' / name, gt, pred, overlays)
+        save_overlay(dataset / 'images' / 'test' / name, gt, pred, overlays, overlay_title)
     if pending:
         raise ValueError(f'Missing test predictions: {sorted(pending)}')
 

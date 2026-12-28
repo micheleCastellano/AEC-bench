@@ -1,3 +1,10 @@
+- eliminare AEC-bench/doc/report-confronto-relationformer-yolo-ocr.md
+
+- terminato il training del relationformer sullo split di yolo, creare un nuovo report di confronto tra relationformer, yolo e yolo + ocr -->  AEC-bench/doc/prompt/prompt-confronto.txt
+- passare a yolo per il riconoscimento degli oggetti nelle stanze
+
+
+
 PROMPT
 leggi:
 - AEC-bench/doc/descrizione-progetto.md

@@ -1,0 +1,75 @@
+Implementa ed esegui un esperimento riproducibile YOLO11s + OCR in AEC-bench.
+L'obiettivo è misurare quanto le scritte nelle planimetrie migliorano la
+classificazione degli ambienti già rilevati, senza riaddestrare YOLO.
+
+INPUT E OUTPUT
+- Crea il file Python experiments/yolo_rooms_ocr.py, eseguibile come
+  `python -m experiments.yolo_rooms_ocr` dalla radice di AEC-bench.
+- Usa AEC-bench/.venv, il checkpoint train/weights/best.pt e il dataset data/
+  della run output/yolo-rooms/by-verification/20261228-100044-403. Leggi il test
+  dal manifest data/splits.json: 18 immagini. Per l'OCR usa gli originali
+  di data/all-images/ indicati da original nel manifest, non gli overlay.
+- Esponi almeno --dataset, --weights, --images, --out e --device. Salva in un
+  nuovo --out le metriche delle due varianti e un audit JSON delle scritte
+  OCR e delle decisioni. Non sovrascrivere il baseline esistente.
+- Dopo avere eseguito l'esperimento, salva l'analisi in
+  doc/report-yolo-rooms-ocr.md. Non sostituire doc/report-yolo-rooms.md.
+
+INFERENZA E FUSIONE
+1. Esegui YOLO una sola volta sui campioni di test, con la stessa risoluzione
+   e gli stessi parametri del baseline in experiments/yolo_rooms.py (confidenza
+   minima 0,001, NMS IoU 0,70). Confronta le predizioni originali e una copia
+   con sole classi modificate: coordinate, punteggi, ordine e numero di
+   predizioni devono essere identici. Non ripetere la NMS dopo il cambio.
+2. Esegui l'OCR localmente, con un motore che restituisca testo, coordinate e
+   confidenza e copra inglese, francese e finlandese. Documenta dipendenze,
+   versione e parametri; gestisci almeno il testo ruotato di 90° e 180° e
+   riporta se il testo obliquo non viene letto. Riporta le coordinate OCR
+   al sistema YOLO con la scala del letterbox del progetto (padding a destra
+   e in basso, nessun offset). Non inviare planimetrie a servizi esterni.
+3. Importa il dizionario hardcoded da experiments/yolo_rooms_ocr_dictionary.py.
+   Normalizza maiuscole, diacritici, punteggiatura e spazi. Riconosci frasi
+   intere, anche su due righe vicine, senza sottostringhe o corrispondenze
+   fuzzy. Accetta gli identificativi numerici finali di BEDROOM e CHAMBRE;
+   conserva invece BED 1 e BED 2 come voci intere, senza ammettere BED isolato.
+   Le abbreviazioni brevi (ad es. MH, OH, KT, PH, WC) valgono solo da sole
+   come scritta, non in sigle di appartamento o dentro altre parole.
+   Non estrarre singole classi da scritte composte come LIVING/KITCHEN/DINING,
+   R+K, 2H+KT o 3H+K+KHH+KPH+S. Ignora superfici, quote, note tecniche,
+   simboli e termini senza mapping sicuro (es. SHED, KHH, TEKN., WR).
+4. Associa una scritta riconosciuta a un solo riquadro YOLO che ne contiene
+   il centro; se più box lo contengono, preferisci la maggiore quota di area
+   della scritta contenuta, quindi il box più piccolo, con spareggio
+   deterministico. Se un riquadro riceve una sola classe OCR valida e
+   sufficientemente sicura, questa ha la precedenza sulla classe YOLO.
+   Se nessuna scritta è utilizzabile o scritte accettate indicano classi
+   diverse nello stesso box, mantieni la classe YOLO. Non usare ground truth,
+   trascrizioni manuali per immagine o regole legate al nome del file nelle
+   decisioni. Fissa le soglie in anticipo o sulla validation, non sul test.
+5. Nell'audit registra per immagine il testo, la confidenza OCR, il termine
+   del dizionario, il box candidato, classe prima/dopo e motivo della decisione
+   (accordo, override, conflitto, nessun box, testo non mappato o confidenza
+   insufficiente). Aggiungi test mirati per precedenza OCR, conflitto, assenza
+   di testo, alias brevi/composti e trasformazione delle coordinate.
+
+VALUTAZIONE E REPORT
+- Confronta YOLO e YOLO+OCR sugli stessi 18 campioni. Riusa il valutatore
+  AEC-bench per room_AP senza classe, room_mAP e AP50 per classe; confronta
+  anche i gruppi verificato/non verificato. Controlla che room_AP senza classe
+  non cambi e che il baseline riproduca test/metrics.json della run.
+- Con IoU ≥ 0,50 e confidenza YOLO ≥ 0,25, usa gli stessi abbinamenti
+  indipendenti dalla classe in entrambe le varianti. Riporta accuratezza di
+  classificazione tra gli ambienti abbinati, copertura OCR e numero di
+  override, correzioni (errata→corretta), regressioni (corretta→errata)
+  e cambi errata→errata. Distingui questi conteggi dagli override complessivi,
+  che possono includere predizioni senza abbinamento.
+- Inserisci nel report una tabella per classe con occorrenze train/test,
+  localizzazione, accuratezza di classificazione e AP50 prima/dopo, con
+  delta in punti percentuali. Includi esempi di correzioni e regressioni,
+  immagini senza miglioramento, limiti dell'OCR e comando per riprodurre la
+  prova. Non presumere che il risultato migliori.
+- Dichiara esplicitamente che il vocabolario è stato costruito leggendo
+  le immagini di test: questo è un risultato esplorativo con vocabolario
+  informato dal test, non una stima indipendente di generalizzazione.
+  Per confermarlo, congela dizionario e soglie prima di valutare un nuovo
+  insieme di planimetrie mai ispezionato.
