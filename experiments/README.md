@@ -42,3 +42,67 @@ delle annotazioni corrispondano al server prima di effettuare modifiche;
 poi sostituisce il campo `result` di ogni annotazione. Non crea task o
 annotazioni. Gli aggiornamenti multipli non sono atomici: in caso di errore,
 quelli gia' eseguiti rimangono salvati.
+## Esperimento YOLO: rilevamento degli ambienti
+
+YOLO11s predice bounding box e gli 11 tipi di ambiente di Label Studio, inclusi
+`Outdoor` e `OpenToBelow`. Non usa OCR e non predice oggetti o archi. Le immagini
+restano intere, con lo stesso letterbox bianco di AEC-bench (1024 px di default).
+
+Dal container Linux con GPU NVIDIA visibile e PyTorch/torchvision CUDA gia
+installati, eseguire dalla radice di AEC-bench:
+
+```sh
+python -m pip install -e . -r experiments/requirements-yolo-rooms.txt
+python -c 'import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name(0))'
+
+split=by-verification  # oppure current
+dataset="output/yolo-rooms/$split/data"
+run="output/yolo-rooms/$split/train"
+
+python -m experiments.yolo_rooms prepare --split "$split" --out "$dataset"
+python -m experiments.yolo_rooms train --dataset "$dataset" --out "$run" --device 0
+python -m experiments.yolo_rooms evaluate --dataset "$dataset" --weights "$run/weights/best.pt" \
+  --out "output/yolo-rooms/$split/test" --device 0
+```
+
+Il training usa di default i pesi preaddestrati `yolo11s.pt` (scaricati al primo
+uso, oppure forniti come file locale con `--model`), 100 epoche e batch 8.
+Usa la validation per la scelta di `best.pt`; il test si usa solo con
+`evaluate`. Le directory `--out` devono essere nuove. `splits.json` registra i
+nomi delle immagini, lo stato di verifica, la risoluzione e il seed.
+
+- `current`: stesso split AEC-bench per immagine, stratificato per fonte, seed 42
+  (84 train, 18 validation, 18 test).
+- `by-verification`: seed 42 e ripartizione 70/15/15 per immagine separatamente
+  per i due gruppi di `doc/status.csv` (31/7/7 verificate e 53/11/11 non
+  verificate), senza ulteriore stratificazione per fonte. I due train, le due
+  validation e i due test vengono riuniti: si addestra un solo modello.
+
+`metrics.json` riporta `room_AP` (solo localizzazione, ignora il tipo),
+`room_mAP` (media per tipo) e `AP_by_class`, tutti a IoU 0,50, in scala 0-1.
+Un tipo assente dalla ground truth del sottoinsieme ha AP `null` e non entra
+nella media. Con `by-verification` il report include sia il test completo sia
+le metriche sui due gruppi separati. Gli overlay PNG mostrano ground truth e
+predizioni affiancate sul letterbox; per leggibilita mostrano solo predizioni
+con confidenza almeno 0,25, mentre le metriche usano le predizioni da 0,001.
+
+### Training locale su Windows
+
+Dalla radice di AEC-bench, con la `.venv` del progetto gia configurata con
+PyTorch e torchvision CUDA:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\experiments\train_yolo_rooms.ps1
+```
+
+Lo script controlla la GPU, installa Ultralytics se manca, prepara lo split
+`by-verification` e avvia il training (100 epoche, 1024 px, batch 2, GPU 0).
+Per usare lo split originale e valutare il test dopo il training:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\experiments\train_yolo_rooms.ps1 -Split current -Evaluate
+```
+
+Ogni esecuzione usa una nuova cartella in `output\yolo-rooms\<split>`, con il
+checkpoint in `train\weights\best.pt` e, con `-Evaluate`, il report e gli
+overlay in `test`. Se CUDA esaurisce la memoria, riprovare con `-Batch 1`.

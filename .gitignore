@@ -30,3 +30,4 @@ methods/*/models/ops/*.egg-info/
 !/logs/.gitkeep
 
 tmp
+*.pt
