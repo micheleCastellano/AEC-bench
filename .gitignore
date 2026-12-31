@@ -26,7 +26,7 @@ methods/*/models/ops/dist/
 methods/*/models/ops/*.egg-info/
 
 # SLURM logs
-/logs/*
+# /logs/*
 !/logs/.gitkeep
 
 tmp

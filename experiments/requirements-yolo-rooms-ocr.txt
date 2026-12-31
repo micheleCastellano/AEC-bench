@@ -1,1 +1,1 @@
-tesserocr==2.9.1
+-r ../methods/modpipe/requirements-ocr.txt

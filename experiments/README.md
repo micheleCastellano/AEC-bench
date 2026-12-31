@@ -74,7 +74,7 @@ nomi delle immagini, lo stato di verifica, la risoluzione e il seed.
 - `current`: stesso split AEC-bench per immagine, stratificato per fonte, seed 42
   (84 train, 18 validation, 18 test).
 - `by-verification`: seed 42 e ripartizione 70/15/15 per immagine separatamente
-  per i due gruppi di `doc/status.csv` (31/7/7 verificate e 53/11/11 non
+  per i due gruppi di `doc/other/status.csv` (31/7/7 verificate e 53/11/11 non
   verificate), senza ulteriore stratificazione per fonte. I due train, le due
   validation e i due test vengono riuniti: si addestra un solo modello.
 
@@ -182,3 +182,99 @@ La regola C non elimina le predizioni sotto soglia dalle metriche.
 sugli abbinamenti a confidenza almeno 0,25 e IoU almeno 0,50. `audit.json`
 documenta le assegnazioni per le scritte con alias e confidenza OCR
 sufficiente. Nessuna soglia viene ottimizzata sul test.
+
+## Esperimento YOLO11s: oggetti su planimetrie e ritagli
+
+[`yolo_items.py`](yolo_items.py) usa il manifest `by-verification` della run
+ambienti `20261228-100044-403` (84/18/18 planimetrie) e i GraphML correnti.
+Tiene nel vocabolario tutte le 45 classi `item`, incluse porte, finestre,
+passaggi e `UnknownItem`; il report espone le frequenze per riconoscere le
+classi assenti dal train o dal test.
+
+- `full`: una planimetria intera per input.
+- `crops`: un ritaglio per riquadro di stanza annotato, esteso del 3,125%
+  del lato lungo della planimetria su ciascun lato (32 px a 1024), senza
+  uscire dall'immagine. Nel dataset dei ritagli un oggetto e' annotato
+  quando almeno meta' della sua area ricade nel ritaglio; il box e'
+  tagliato al bordo. Piu' ritagli possono contenere lo stesso oggetto.
+
+Entrambe le varianti usano il letterbox bianco a 1024 px e partono dallo
+stesso `yolo11s.pt`. Ogni epoca sui ritagli contiene piu' input: non e' un
+confronto a parita' di tempo o numero di aggiornamenti. Non si usano stanze
+predette, OCR o archi del grafo.
+
+Dalla radice del progetto, con `.venv` gia configurata per YOLO e
+`yolo11s.pt` presente in locale:
+
+```bash
+bash experiments/train_yolo_items.sh
+```
+
+Il [launcher](train_yolo_items.sh) prepara entrambi i dataset, addestra
+prima `full` e poi `crops` (100 epoche, batch 8, 4 worker, GPU 0 di default)
+e confronta i due `best.pt` sul test. Ogni training ha al massimo tre
+tentativi totali, riparte dai pesi preaddestrati e conserva ogni tentativo
+in una directory separata. Se un training esaurisce i tentativi, lo
+script termina con errore senza passare alla fase successiva. Si puo'
+passare una nuova directory di run come argomento e impostare le
+variabili `EPOCHS`, `BATCH`, `WORKERS` e `DEVICE`.
+
+Per lasciare la run in `screen` con log aggiornato ogni secondo:
+
+```bash
+name="yolo-items-$(date +%Y%m%d-%H%M%S)"
+screen -dmS "$name" -L -Logfile "$PWD/logs/$name.log" bash experiments/train_yolo_items.sh
+screen -S "$name" -p 0 -X logfile flush 1
+```
+
+I risultati in `test/` comprendono `metrics.json`, `predictions.json`
+(box in pixel originali, etichette 1-based) e overlay a tre pannelli. Le
+predizioni dei ritagli vengono rimappate per planimetria, con NMS per
+classe a IoU 0,70 per rimuovere i duplicati. Le AP50 a 101 punti sono
+calcolate sulle stesse annotazioni: prima su tutti gli oggetti, poi solo
+su quelli interamente visibili in almeno un ritaglio (gli altri box
+annotati sono ignorati in entrambi i metodi in questo secondo calcolo).
+Il recall per gli oggetti con lato minore sotto 16 px a scala 1024 usa
+il test intero, confidenza almeno 0,25, IoU almeno 0,50 e abbinamento
+senza vincolo di classe. Gli overlay usano la stessa soglia di confidenza
+0,25; per l'AP la soglia in inferenza e' 0,001.
+
+## Esperimento YOLO11s: modello unico o detector separati
+
+[`yolo_joint.py`](yolo_joint.py) unisce le annotazioni YOLO di ambienti e
+oggetti sulla planimetria intera (11 + 45 classi). Riusa i dataset dei due
+esperimenti precedenti, verifica gli identificativi in ogni split e
+richiede che le immagini siano identiche byte per byte. Non usa OCR,
+ritagli o archi.
+
+```bash
+bash experiments/train_yolo_joint.sh
+```
+
+Il [launcher](train_yolo_joint.sh) prepara il dataset, addestra il modello
+unico partendo da `yolo11s.pt` (100 epoche, batch 8, 4 worker e GPU 0 di
+default; massimo tre tentativi totali) e confronta `best.pt` con i due
+checkpoint separati sulle stesse 18 immagini di test. Non riaddestra i
+baseline. I risultati sono in `output/yolo-joint/by-verification/`, sotto
+la directory della run. Si puo' passare una directory nuova come
+argomento e impostare `EPOCHS`, `BATCH`, `WORKERS` e `DEVICE`.
+
+Le AP50 senza classe, mAP50 e AP50 per classe si calcolano separatamente
+per ambienti e oggetti, con confidenza minima 0,001, IoU 0,50 per l'AP
+e 0,70 per NMS. Si usa un limite di 300 predizioni per gruppo: il
+modello unico emette fino a 600 box prima della separazione, con un tetto
+di 300 per ciascun gruppo dopo la separazione. Il report indica quante
+planimetrie raggiungono i limiti in inferenza. Tutti i box sono tagliati
+al contenuto della planimetria, nella scala del letterbox 1024. Per porte,
+finestre e passaggi si riportano anche gli abbinamenti della stessa classe
+e i box non abbinati a confidenza almeno 0,25. Alla stessa soglia si
+riporta il richiamo degli oggetti piccoli (lato minore sotto 16 px,
+abbinamento senza vincolo di classe).
+
+La latenza p50/p90 misura, con batch 1, il tempo per planimetria dopo il
+warm-up, dall'immagine gia' decodificata fino ai box in memoria CPU:
+include il post-processing e, per la baseline, entrambe le inferenze in
+serie. Esclude lettura del file e caricamento del modello. Le due
+alternative si alternano in ordine e sono misurate tre volte per
+immagine. Il JSON delle predizioni usa coordinate in pixel sul letterbox
+e ID a partire da 1 all'interno di ciascun gruppo.

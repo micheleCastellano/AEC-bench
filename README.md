@@ -1,7 +1,8 @@
 # AEC-bench
 
 Planimetrie annotate come grafi (ambienti e oggetti come nodi, relazioni `connected_to`/`contains` come archi)
-e una pipeline Relationformer che converte un'immagine nel grafo GraphML, adattata da PID2Graph-bench.
+e due metodi per convertire un'immagine in GraphML: Relationformer, adattato da PID2Graph-bench,
+e ModPipe, basato su due YOLO11s e regole geometriche.
 
 - dati: `data/all-images` (immagini), `data/graphml` (grafi), `data/label-studio` (export di Label Studio);
 - regole di annotazione e configurazione: [doc/](doc/); conversione Label Studio → GraphML:
@@ -14,6 +15,7 @@ e una pipeline Relationformer che converte un'immagine nel grafo GraphML, adatta
 aec2graph/                  pacchetto condiviso: GraphML, preprocessing, dataset, metriche, valutazione
 configs/classes/            mappe delle classi (grouped.yaml: room, door, window, openspace, item)
 methods/relationformer/     Relationformer: train.py, evaluate.py, predict.py, configs/, scripts/
+methods/modpipe/            Metodo modulare: training dei detector, inferenza, OCR e valutazione del grafo
 scripts/                    venv condiviso, ambiente del cluster, job SLURM di preprocessing
 tests/                      test
 ```
@@ -27,6 +29,9 @@ Locale (Windows): `powershell -ExecutionPolicy Bypass -File methods\relationform
 dell'operatore CUDA). Cluster: `bash scripts/setup_env.sh` e `bash methods/relationformer/scripts/setup_env.sh`.
 
 ## Utilizzo
+
+Per addestrare i due YOLO11s e valutare il grafo sul test con un solo comando,
+vedi la [guida ModPipe](methods/modpipe/README.md). I comandi seguenti sono per Relationformer.
 
 ```bash
 # 1. preprocessing: letterbox 1024 + split 70/15/15 stratificato per fonte
